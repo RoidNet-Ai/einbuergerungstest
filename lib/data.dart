@@ -39,7 +39,7 @@ const states = <String>[
 
 class Question {
   Question(this.id, this.state, this.n, this.text, this.options, this.answer,
-      this.images, this.credit, this.help);
+      this.images, this.credit, this.help, [this.explain = const {}]);
 
   factory Question.fromJson(Map<String, dynamic> j) {
     final help = <String, ({String q, List<String> o})>{};
@@ -62,6 +62,10 @@ class Question {
       ((j['img'] as List?) ?? const []).cast<String>(),
       j['credit'] as String?,
       help,
+      {
+        for (final e in ((j['x'] as Map?) ?? const {}).entries)
+          e.key as String: e.value as String,
+      },
     );
   }
 
@@ -73,6 +77,8 @@ class Question {
   final int answer;
   final List<String> images;
   final String? credit;
+  /// Short "why" per language (de always when present).
+  final Map<String, String> explain;
   final Map<String, ({String q, List<String> o})> help;
 
   bool get imageOptions => images.length == 4;

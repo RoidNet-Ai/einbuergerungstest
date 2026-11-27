@@ -1,0 +1,70 @@
+g61|Volkssouveränität heißt: Alle Staatsgewalt geht vom Volk aus (Art. 20 Abs. 2 Grundgesetz).|Popular sovereignty means all state authority comes from the people (Art. 20(2) Basic Law).
+g62|Die Wahl des Parlaments eines Bundeslandes heißt Landtagswahl. In den Stadtstaaten heißt das Parlament anders (z. B. Abgeordnetenhaus, Bürgerschaft).|Electing a state parliament is called a Landtagswahl. City-states use other names (e.g. Abgeordnetenhaus, Bürgerschaft).
+g63|Die Exekutive (Regierung und Verwaltung) führt Gesetze aus. Gerichte gehören zur Judikative.|The executive (government and administration) carries out laws. Courts belong to the judiciary.
+g64|Der Staat ist dreistufig aufgebaut: Bund, Länder und Kommunen (Gemeinden).|The state has three levels: federation, states and municipalities.
+g65|Der Bundestag wählt den Kanzler, aber das Kabinett (die Minister) bildet der Bundeskanzler selbst.|The Bundestag elects the Chancellor, but the Chancellor forms the cabinet (the ministers).
+g66|Die größten jüdischen Gemeinden Deutschlands gibt es in Berlin und München.|The largest Jewish communities in Germany are in Berlin and Munich.
+g67|Schulpolitik gehört zur Kulturhoheit der Länder.|Education policy is part of the states’ cultural sovereignty.
+g68|Das Schulwesen steht nach Artikel 7 des Grundgesetzes unter der Aufsicht des Staates.|Under Article 7 of the Basic Law the school system is under state supervision.
+g69|Die unterste politische Ebene sind die Gemeinden (Kommunen), darüber Länder und Bund.|The lowest political level is the municipality; states and the federation are above it.
+g70|Der Bundespräsident schlägt dem Bundestag den Kanzlerkandidaten zur Wahl vor und ernennt den Gewählten (Art. 63).|The Federal President proposes the Chancellor candidate to the Bundestag and appoints the person elected (Art. 63).
+g71|Kanzleramt und Bundestag sind in Berlin. Dort arbeitet der Kanzler meistens.|The Chancellery and the Bundestag are in Berlin, where the Chancellor mostly works.
+g72|Stand des Katalogs (2025): Bundeskanzler ist Friedrich Merz (CDU), seit Mai 2025. Vor der Prüfung bitte aktuell prüfen.|As of the 2025 catalogue: Chancellor is Friedrich Merz (CDU), since May 2025. Check the current office-holder before your exam.
+g73|Stand des Katalogs (2025): Nach der Bundestagswahl 2025 sind CDU/CSU und AfD die größten Fraktionen. Vor der Prüfung bitte aktuell prüfen.|As of the 2025 catalogue: after the 2025 federal election CDU/CSU and AfD are the largest groups. Check before your exam.
+g74|Das Parlament für ganz Deutschland ist der Bundestag in Berlin. Die Länder haben eigene Landtage.|The parliament for all of Germany is the Bundestag in Berlin. The states have their own Landtage.
+g75|Stand des Katalogs (2025): Bundespräsident ist Frank-Walter Steinmeier. Seine Amtszeit endet 2027. Vor der Prüfung bitte aktuell prüfen.|As of the 2025 catalogue: Federal President is Frank-Walter Steinmeier. His term ends in 2027. Check before your exam.
+g76|CDU = Christlich Demokratische Union.|CDU = Christian Democratic Union.
+g77|Die Bundeswehr sind die deutschen Streitkräfte. Sie ist eine Parlamentsarmee: Der Bundestag entscheidet über Einsätze.|The Bundeswehr is the German armed forces. It is a parliamentary army: the Bundestag decides on deployments.
+g78|SPD = Sozialdemokratische Partei Deutschlands.|SPD = Social Democratic Party of Germany.
+g79|FDP = Freie Demokratische Partei.|FDP = Free Democratic Party.
+g80|Das Bundesverfassungsgericht in Karlsruhe legt das Grundgesetz verbindlich aus.|The Federal Constitutional Court in Karlsruhe interprets the Basic Law with binding effect.
+g81|Der Bundestag wählt den Bundeskanzler (Art. 63).|The Bundestag elects the Federal Chancellor (Art. 63).
+g82|Der Bundeskanzler leitet das Kabinett und bestimmt die Richtlinien der Politik (Art. 65).|The Chancellor chairs the cabinet and sets the guidelines of policy (Art. 65).
+g83|Der Bundestag wählt den Bundeskanzler. Das Volk wählt nur den Bundestag.|The Bundestag elects the Chancellor. The people only elect the Bundestag.
+g84|Der Bundespräsident repräsentiert die Bundesrepublik nach innen und außen. Er hat überwiegend zeremonielle Aufgaben.|The Federal President represents the Republic at home and abroad. The role is mostly ceremonial.
+g85|Der Bundesrat besteht aus Vertretern der Landesregierungen.|The Bundesrat consists of representatives of the state governments.
+g86|Die Bundesversammlung wählt den Bundespräsidenten. Sie besteht aus Bundestagsabgeordneten und Vertretern der Länder.|The Federal Convention elects the Federal President. It consists of MPs and delegates from the states.
+g87|Staatsoberhaupt ist der Bundespräsident. Der Bundeskanzler ist Regierungschef.|The Federal President is head of state. The Chancellor is head of government.
+g88|Die Opposition kontrolliert die Regierung und zeigt Alternativen auf.|The opposition checks the government and offers alternatives.
+g89|Abgeordnete einer Partei im Parlament bilden eine Fraktion.|MPs of one party in parliament form a parliamentary group (Fraktion).
+g90|Die Länder wirken über den Bundesrat an der Bundesgesetzgebung mit.|The states take part in federal legislation through the Bundesrat.
+g91|Ändert sich die Mehrheit im Bundesrat, kann die Bundesregierung Gesetze schwerer durchsetzen.|If the majority in the Bundesrat changes, it can be harder for the federal government to pass laws.
+g92|CSU = Christlich-Soziale Union. Sie tritt nur in Bayern an und bildet mit der CDU eine Fraktion.|CSU = Christian Social Union. It runs only in Bavaria and forms a joint group with the CDU.
+g93|Die Zweitstimme entscheidet über die Sitzverteilung im Bundestag.|The second vote determines how seats are distributed in the Bundestag.
+g94|Das aktive Wahlrecht bei der Bundestagswahl beginnt mit 18 Jahren.|The right to vote in federal elections starts at 18.
+g95|Für Kinder in Deutschland gilt die Schulpflicht.|Compulsory schooling applies to children in Germany.
+g96|Volksverhetzung (§ 130 StGB) einschließlich der Holocaust-Leugnung wird mit bis zu fünf Jahren Freiheitsstrafe oder Geldstrafe bestraft.|Incitement to hatred (§ 130 Criminal Code), including Holocaust denial, is punishable by up to five years in prison or a fine.
+g97|Bei fester Anstellung werden Sozialversicherungsbeiträge automatisch vom Gehalt abgezogen.|With regular employment, social insurance contributions are deducted from your pay automatically.
+g98|Wechseln Abgeordnete die Fraktion, kann sich die Mehrheit der Regierung im Parlament ändern.|If MPs switch groups, the government’s majority in parliament can change.
+g99|Die Sozialversicherung zahlen Arbeitgeber und Arbeitnehmer gemeinsam.|Employers and employees pay social insurance together.
+g100|Die Lebensversicherung ist eine private Vorsorge. Die gesetzliche Sozialversicherung umfasst Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.|Life insurance is private provision. Statutory social insurance covers health, care, pension, unemployment and accident insurance.
+g101|Gewerkschaften vertreten die Interessen der Arbeitnehmer, z. B. bei Löhnen und Arbeitsbedingungen.|Trade unions represent employees’ interests, e.g. on pay and working conditions.
+g102|Das Bundesverdienstkreuz ist die höchste Anerkennung für Verdienste um die Bundesrepublik.|The Federal Cross of Merit is the Federal Republic’s highest recognition of service.
+g103|Ampel: Rot (SPD), Gelb (FDP), Grün (Bündnis 90/Die Grünen). Diese Koalition regierte 2021 bis 2025.|Traffic light: red (SPD), yellow (FDP), green (Alliance 90/The Greens). This coalition governed from 2021 to 2025.
+g104|Schwangerschaft und Mutterschaft sind besonders geschützt. Eine Kündigung deshalb ist unzulässig (Mutterschutzgesetz).|Pregnancy and motherhood are specially protected. Dismissal for that reason is not allowed (Maternity Protection Act).
+g105|Wahlhelfer zählen nach Schließung der Wahllokale die Stimmen aus.|Election assistants count the votes once polling stations close.
+g106|Wahlhelfer zählen nach Schließung der Wahllokale die Stimmen aus.|Election assistants count the votes once polling stations close.
+g107|Der Bundestag wird für vier Jahre gewählt.|The Bundestag is elected for four years.
+g108|Wählen darf, wer Deutscher ist und mindestens 18 Jahre alt ist.|You may vote if you are German and at least 18.
+g109|Bundestagswahlen finden normalerweise alle vier Jahre statt.|Federal elections are normally held every four years.
+g110|Der Bundestag wird für vier Jahre gewählt.|The Bundestag is elected for four years.
+g111|Der öffentliche Aufruf zur Vernichtung Israels ist strafbar. Er verstößt u. a. gegen das Verbot der Volksverhetzung.|Publicly calling for Israel’s destruction is a criminal offence, e.g. under the ban on incitement to hatred.
+g112|Wahlen in Deutschland sind geheim: Niemand muss sagen, was er gewählt hat.|Elections in Germany are secret: nobody has to say whom they voted for.
+g113|Es gewinnt die Partei mit den meisten Stimmen. Sie bildet meist mit Partnern die Regierung.|The party with the most votes wins. It usually forms a government with partners.
+g114|Wählen ist ein Recht, keine Pflicht. In Deutschland gibt es keine Wahlpflicht.|Voting is a right, not a duty. Germany has no compulsory voting.
+g115|Aktives Wahlrecht heißt: Man darf selbst wählen. Passives Wahlrecht heißt: Man darf gewählt werden.|Active suffrage means you may vote. Passive suffrage means you may stand for election.
+g116|Wählen zu dürfen heißt aktives Wahlrecht.|Being allowed to vote is called active suffrage.
+g117|Parteien brauchen mindestens 5 % der Zweitstimmen, um in den Bundestag zu kommen (oder drei Direktmandate).|Parties need at least 5% of second votes to enter the Bundestag (or three direct seats).
+g118|Makkabi-Vereine stehen allen Menschen offen, unabhängig von Religion oder Herkunft.|Maccabi clubs are open to everyone, regardless of religion or background.
+g119|Frei heißt: ohne Zwang entscheiden, ob und wen man wählt.|Free means deciding without coercion whether to vote and whom to vote for.
+g120|Das Wahlsystem verbindet Mehrheitswahl (Erststimme, Direktkandidat) und Verhältniswahl (Zweitstimme, Parteiliste).|The system combines majority voting (first vote, direct candidate) with proportional voting (second vote, party list).
+g121|Die Mindestgrenze von 5 % der Stimmen heißt Fünf-Prozent-Hürde.|The minimum share of 5% of votes is called the five-percent hurdle.
+g122|Wahlen sind allgemein, unmittelbar, frei, gleich und geheim (Art. 38).|Elections are universal, direct, free, equal and secret (Art. 38).
+g123|Die 5-%-Hürde ist der Mindestanteil an Stimmen, den eine Partei für Parlamentssitze braucht.|The 5% hurdle is the minimum share of votes a party needs to win seats.
+g124|Bei der Bundestagswahl wird das Parlament für ganz Deutschland gewählt.|The federal election elects the parliament for the whole of Germany.
+g125|Regelmäßige Wahlen ermöglichen einen friedlichen Regierungswechsel nach dem Willen der Mehrheit.|Regular elections allow a peaceful change of government according to the majority’s will.
+g126|Vor der Wahl schickt die Gemeinde eine Wahlbenachrichtigung an alle Wahlberechtigten.|Before an election the municipality sends a polling card to every eligible voter.
+g127|Die Hürde verhindert eine Zersplitterung des Parlaments und erleichtert die Regierungsbildung.|The hurdle prevents a fragmented parliament and makes forming a government easier.
+g128|Vom Volk gewählte Parlamentsmitglieder heißen Abgeordnete.|Parliament members elected by the people are called Abgeordnete (MPs).
+g129|Das Volk wählt direkt den Bundestag. Kanzler und Bundespräsident werden indirekt gewählt.|The people directly elect the Bundestag. The Chancellor and Federal President are elected indirectly.
+g130|Gültig ist ein Stimmzettel, wenn der Wählerwille eindeutig erkennbar ist, ohne Zusätze oder Streichungen.|A ballot is valid if the voter’s intention is clearly recognisable, with no additions or crossings out.

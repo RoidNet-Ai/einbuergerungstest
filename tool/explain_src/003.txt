@@ -1,0 +1,70 @@
+g131|Der Bürgermeister ist das Oberhaupt einer Gemeinde. In Großstädten heißt das Amt oft Oberbürgermeister.|The mayor is the head of a municipality. In big cities the office is often called Oberbürgermeister.
+g132|Ehrenamtlich heißt freiwillig und unbezahlt, z. B. in Vereinen, Verbänden oder der Feuerwehr.|Voluntary work means unpaid and by choice, e.g. in clubs, associations or the fire brigade.
+g133|Bei Bundestags- und Landtagswahlen ist Briefwahl erlaubt. Man beantragt die Unterlagen vorher bei der Gemeinde.|Postal voting is allowed in federal and state elections. You request the papers beforehand from the municipality.
+g134|Bürger können sich politisch einbringen, z. B. in einer Bürgerinitiative. Das ist legal und wirksam.|Citizens can take part politically, e.g. in a citizens’ initiative. This is legal and effective.
+g135|Gewerkschaften vertreten Arbeitnehmer.|Trade unions represent employees.
+g136|Bei ungerechtfertigter Kündigung ist das Arbeitsgericht zuständig.|The labour court is responsible for unfair dismissal.
+g137|Für Streit in der Arbeitswelt ist das Arbeitsgericht zuständig.|The labour court handles disputes in working life.
+g138|Gegen eine ungerechtfertigte Kündigung kann man Kündigungsschutzklage beim Arbeitsgericht erheben. Die Frist beträgt in der Regel drei Wochen.|You can file a dismissal-protection claim at the labour court. The deadline is normally three weeks.
+g139|Ein Strafprozess findet statt, wenn jemand angeklagt wird, eine Straftat begangen zu haben.|A criminal trial takes place when someone is charged with a crime.
+g140|Schöffen sind ehrenamtliche Richter. Sie entscheiden gemeinsam mit Berufsrichtern über Schuld und Strafe.|Lay judges (Schöffen) sit alongside professional judges and decide on guilt and sentence together.
+g141|Rechtsanwälte beraten in Rechtsfragen und vertreten Mandanten vor Gericht.|Lawyers advise on legal matters and represent clients in court.
+g142|Richter arbeiten an Gerichten und sprechen Urteile. Sie sind unabhängig.|Judges work at courts and deliver judgments. They are independent.
+g143|Richter gehören zur Judikative, der rechtsprechenden Gewalt.|Judges belong to the judiciary, the judicial power.
+g144|Richter gehören zur rechtsprechenden Gewalt (Judikative).|Judges belong to the judicial power (judiciary).
+g145|Richter arbeiten für die Judikative. Die anderen Gewalten sind Legislative und Exekutive.|Judges work for the judiciary. The other powers are legislature and executive.
+g146|Ein Verfahren vor Gericht heißt Prozess.|A procedure before a court is called a trial (Prozess).
+g147|Richter sprechen Recht, d. h. sie entscheiden Rechtsfälle.|Judges administer justice, i.e. they decide legal cases.
+g148|Die Polizei überwacht die Einhaltung der Gesetze und schützt die öffentliche Sicherheit.|The police monitor compliance with the law and protect public safety.
+g149|Antisemitismus ist Judenfeindlichkeit. Das Leugnen des Holocaust ist ein Beispiel dafür und strafbar.|Antisemitism is hostility towards Jews. Denying the Holocaust is an example and is a crime.
+g150|Schöffen sind ehrenamtliche Richter ohne juristische Ausbildung.|Schöffen are lay judges without legal training.
+g151|Die DDR baute 1961 die Berliner Mauer, um die Flucht in den Westen zu stoppen.|East Germany (GDR) built the Berlin Wall in 1961 to stop people fleeing west.
+g152|Die NS-Zeit dauerte von 1933 bis 1945.|The Nazi era lasted from 1933 to 1945.
+g153|Am 8. Mai 1945 trat die Kapitulation Deutschlands in Kraft. Der Krieg in Europa war zu Ende.|On 8 May 1945 Germany’s surrender took effect. The war in Europe was over.
+g154|Der Zweite Weltkrieg endete in Europa 1945.|The Second World War ended in Europe in 1945.
+g155|Die Nationalsozialisten waren von 1933 bis 1945 an der Macht.|The Nazis were in power from 1933 to 1945.
+g156|Hitler wurde am 30. Januar 1933 Reichskanzler.|Hitler became Reich Chancellor on 30 January 1933.
+g157|Nach 1933 errichteten die Nationalsozialisten eine Diktatur.|After 1933 the Nazis set up a dictatorship.
+g158|Das „Dritte Reich“ war die nationalsozialistische Diktatur 1933 bis 1945.|The “Third Reich” was the Nazi dictatorship from 1933 to 1945.
+g159|Freie Wahlen gab es im Nationalsozialismus nicht. Parteien außer der NSDAP wurden verboten.|There were no free elections under National Socialism. All parties except the NSDAP were banned.
+g160|Der Zweite Weltkrieg dauerte von 1939 bis 1945.|The Second World War lasted from 1939 to 1945.
+g161|Der NS-Staat betrieb staatlichen Rassismus, besonders gegen Juden. Er führte zum Holocaust.|The Nazi state practised state racism, especially against Jews. It led to the Holocaust.
+g162|Stauffenberg versuchte am 20. Juli 1944, Hitler mit einer Bombe zu töten. Das Attentat scheiterte.|On 20 July 1944 Stauffenberg tried to kill Hitler with a bomb. The attempt failed.
+g163|Im November 1938 zerstörten die Nationalsozialisten Synagogen und jüdische Geschäfte (Novemberpogrome).|In November 1938 the Nazis destroyed synagogues and Jewish shops (November pogroms).
+g164|Am 9. November 1938 brannten Synagogen, jüdische Geschäfte wurden zerstört. Man nennt es auch Reichspogromnacht.|On 9 November 1938 synagogues burned and Jewish shops were destroyed. It is also called the Night of Broken Glass.
+g165|Konrad Adenauer (CDU) war von 1949 bis 1963 der erste Bundeskanzler.|Konrad Adenauer (CDU) was the first Chancellor, from 1949 to 1963.
+g166|„Wir sind das Volk“ riefen die Menschen 1989 bei den Montagsdemonstrationen in der DDR, zum Beispiel in Leipzig.|“We are the people” was shouted at the 1989 Monday demonstrations in East Germany, for example in Leipzig.
+g167|Die vier Alliierten waren USA, Sowjetunion, Großbritannien und Frankreich.|The four Allied powers were the USA, Soviet Union, Britain and France.
+g168|Japan war kein Besatzer Deutschlands. Es war im Krieg mit Deutschland verbündet.|Japan did not occupy Germany. It was Germany’s wartime ally.
+g169|Die Bundesrepublik wurde 1949 gegründet. Das Grundgesetz trat am 23. Mai 1949 in Kraft.|The Federal Republic was founded in 1949. The Basic Law came into force on 23 May 1949.
+g170|Im NS-Staat wurden Parteien verboten. Es gab nur noch die NSDAP.|In the Nazi state parties were banned. Only the NSDAP remained.
+g171|Soziale Marktwirtschaft: Angebot und Nachfrage steuern die Wirtschaft, der Staat sorgt für sozialen Ausgleich.|Social market economy: supply and demand steer the economy, the state ensures social balance.
+g172|Die DDR entstand 1949 in der sowjetischen Besatzungszone.|The GDR emerged in 1949 in the Soviet occupation zone.
+g173|Deutschland ist Gründungsmitglied der EU-Vorläufer (1957, Römische Verträge) und damit der Europäischen Union.|Germany is a founding member of the EU’s predecessors (1957, Treaties of Rome) and so of the European Union.
+g174|Die DDR wurde am 7. Oktober 1949 gegründet.|The GDR was founded on 7 October 1949.
+g175|Es gab vier Besatzungszonen: amerikanisch, britisch, französisch und sowjetisch.|There were four occupation zones: American, British, French and Soviet.
+g176|Zonen: 1 Großbritannien (Nordwesten), 2 Sowjetunion (Osten), 3 USA (Süden), 4 Frankreich (Südwesten).|Zones: 1 Britain (north-west), 2 Soviet Union (east), 3 USA (south), 4 France (south-west).
+g177|Berlin wurde in vier Sektoren geteilt, obwohl es in der sowjetischen Zone lag.|Berlin was divided into four sectors although it lay inside the Soviet zone.
+g178|Die Sowjetunion sperrte 1948 die Landwege nach West-Berlin (Berlin-Blockade). Die Westalliierten versorgten die Stadt per Luftbrücke.|In 1948 the Soviet Union blocked land routes to West Berlin (Berlin Blockade). The Western Allies supplied the city by airlift.
+g179|Der Krieg endete durch die bedingungslose Kapitulation Deutschlands am 8. Mai 1945.|The war ended with Germany’s unconditional surrender on 8 May 1945.
+g180|Konrad Adenauer war der erste Bundeskanzler.|Konrad Adenauer was the first Chancellor.
+g181|Brandts Kniefall am Ehrenmal des Warschauer Ghettos (1970) war eine Geste der Demut und Bitte um Vergebung für deutsche Verbrechen.|Brandt’s kneeling at the Warsaw Ghetto memorial (1970) was a gesture of humility, asking forgiveness for German crimes.
+g182|Das jüdische Gebetshaus heißt Synagoge.|The Jewish house of prayer is called a synagogue.
+g183|Das Wirtschaftswunder, der schnelle Wiederaufbau, war in den 1950er-Jahren.|The “economic miracle”, the rapid reconstruction, took place in the 1950s.
+g184|Israel wurde 1948 auf Grundlage des UN-Teilungsplans von 1947 (Resolution 181) gegründet.|Israel was founded in 1948 on the basis of the UN partition plan of 1947 (Resolution 181).
+g185|Der Eiserne Vorhang trennte den Ostblock (Warschauer Pakt) vom Westen.|The Iron Curtain separated the Eastern bloc (Warsaw Pact) from the West.
+g186|Der Aufstand in der DDR war am 17. Juni 1953. Bis 1990 war der 17. Juni in der Bundesrepublik „Tag der deutschen Einheit“.|The East German uprising was on 17 June 1953. Until 1990, 17 June was “Day of German Unity” in West Germany.
+g187|Die DDR-Flagge hatte Hammer, Zirkel und Ährenkranz im Schwarz-Rot-Gold.|The GDR flag had a hammer, compass and wreath of rye in black-red-gold.
+g188|Die Berliner Mauer wurde 1961 gebaut (13. August).|The Berlin Wall was built in 1961 (13 August).
+g189|Die DDR baute die Mauer 1961.|The GDR built the Wall in 1961.
+g190|DDR = Deutsche Demokratische Republik.|DDR = Deutsche Demokratische Republik (German Democratic Republic, GDR).
+g191|Die Mauer wurde am 9. November 1989 geöffnet.|The Wall was opened on 9 November 1989.
+g192|Brandenburg gehörte zur DDR. Die neuen Länder sind Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen.|Brandenburg was part of the GDR. The new states are Brandenburg, Mecklenburg-Vorpommern, Saxony, Saxony-Anhalt and Thuringia.
+g193|Von 1961 bis 1989 war Berlin durch die Mauer geteilt.|From 1961 to 1989 Berlin was divided by the Wall.
+g194|Der 3. Oktober ist der Tag der Deutschen Einheit, seit der Wiedervereinigung 1990.|3 October is German Unity Day, marking reunification in 1990.
+g195|Sachsen-Anhalt gehörte zur DDR.|Saxony-Anhalt was part of the GDR.
+g196|Die Wende 1989/90 war der Weg von der Diktatur zur Demokratie.|The “Wende” of 1989/90 was the change from dictatorship to democracy.
+g197|Thüringen gehörte zur DDR.|Thuringia was part of the GDR.
+g198|Sachsen gehörte zur DDR.|Saxony was part of the GDR.
+g199|Stasi = Ministerium für Staatssicherheit, der Geheimdienst der DDR, der die Bevölkerung überwachte.|Stasi = Ministry for State Security, the GDR secret police that spied on the population.
+g200|Mecklenburg-Vorpommern gehörte zur DDR.|Mecklenburg-Vorpommern was part of the GDR.

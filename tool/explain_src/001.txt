@@ -1,0 +1,60 @@
+g1|Meinungsfreiheit (Art. 5 Grundgesetz) erlaubt es, Kritik an der Regierung offen zu äußern.|Freedom of expression (Art. 5 Basic Law) lets people openly criticise the government.
+g2|Bis zum 14. Geburtstag entscheiden die Eltern über die Teilnahme am Religionsunterricht, danach das Kind selbst.|Parents decide on religious education until the child turns 14; after that the child decides.
+g3|Rechtsstaat heißt: Auch der Staat ist an Gesetze gebunden. Niemand steht über dem Recht.|In a state under the rule of law, the state is bound by the law too. Nobody is above it.
+g4|Die Meinungsfreiheit steht in Artikel 5 des Grundgesetzes und gehört zu den Grundrechten.|Freedom of expression is in Article 5 of the Basic Law and is a fundamental right.
+g5|Freie Wahlen bedeuten: keine Beeinflussung, kein Zwang und keine Nachteile wegen der Stimmabgabe. Die Wahl ist außerdem geheim.|Free elections mean no pressure, no coercion and no disadvantage for how you vote. The ballot is also secret.
+g6|Die deutsche Verfassung heißt Grundgesetz. Sie gilt seit dem 23. Mai 1949.|The German constitution is called the Basic Law (Grundgesetz). It has been in force since 23 May 1949.
+g7|Glaubens- und Gewissensfreiheit steht in Artikel 4 des Grundgesetzes.|Freedom of faith and conscience is in Article 4 of the Basic Law.
+g8|Das Grundgesetz garantiert Gleichheit vor dem Gesetz, nicht gleiches Einkommen oder Vermögen.|The Basic Law guarantees equality before the law, not equal income or wealth.
+g9|Das Grundrecht auf Asyl (Art. 16a) schützt politisch Verfolgte. Es gilt nur für Menschen ohne deutsche Staatsangehörigkeit.|The right to asylum (Art. 16a) protects the politically persecuted. It applies only to people without German citizenship.
+g10|Eine Geldstrafe ist eine zulässige Strafe. Todesstrafe und Folter sind dagegen verboten.|A fine is a lawful punishment. The death penalty and torture are forbidden.
+g11|Offiziell heißt die Verfassung Grundgesetz für die Bundesrepublik Deutschland.|Its official name is Basic Law for the Federal Republic of Germany.
+g12|Die Pressefreiheit gehört zu den Grundrechten (Art. 5). Die Grundrechte stehen unter besonderem Schutz und sind nicht einfach abschaffbar.|Freedom of the press is a fundamental right (Art. 5). Fundamental rights have special protection and cannot simply be abolished.
+g13|Opposition sind die Abgeordneten, die nicht zur Regierung gehören. Sie kontrolliert und kritisiert die Regierung.|The opposition is made up of MPs who are not part of the government. It checks and criticises the government.
+g14|Meinungsfreiheit gilt auch im Internet. Grenzen setzen z. B. Beleidigung und Verleumdung.|Freedom of expression also applies online. Insults and defamation set limits.
+g15|Zwangsarbeit ist nach Artikel 12 des Grundgesetzes verboten (Ausnahme: gerichtlich angeordnete Freiheitsentziehung).|Forced labour is banned by Article 12 of the Basic Law (apart from labour during court-ordered imprisonment).
+g16|Wer falsche Tatsachen über eine Person verbreitet, kann dafür bestraft werden. Das schränkt die Meinungsfreiheit ein.|Spreading false claims about a person can be punished. That limits freedom of expression.
+g17|Nach Artikel 3 sind alle vor dem Gesetz gleich. Der Staat darf Bürger nicht ungleich behandeln.|Under Article 3 everyone is equal before the law. The state may not treat citizens unequally.
+g18|Artikel 1: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Aufgabe aller staatlichen Gewalt.|Article 1: Human dignity is inviolable. All state authority must respect and protect it.
+g19|Freizügigkeit heißt: Man darf Wohnort und Aufenthaltsort frei wählen und innerhalb Deutschlands umziehen.|Freedom of movement means you can choose where to live and move anywhere in Germany.
+g20|Parteien, die die freiheitliche demokratische Grundordnung beseitigen wollen, sind verfassungswidrig. Darüber entscheidet das Bundesverfassungsgericht.|Parties that aim to abolish the free democratic order are unconstitutional. The Federal Constitutional Court decides this.
+g21|Das Bundeswappen zeigt einen schwarzen Adler mit roten Krallen und roter Zunge auf goldgelbem Grund.|The federal coat of arms shows a black eagle with red claws and tongue on a golden-yellow background.
+g22|Deutschland ist eine Republik: Das Staatsoberhaupt, der Bundespräsident, wird nicht geerbt, sondern gewählt.|Germany is a republic: the head of state, the Federal President, is elected, not inherited.
+g23|Die meisten Erwerbstätigen sind Arbeitnehmer, also angestellt bei einem Unternehmen oder einer Behörde.|Most working people are employees of a company or public authority.
+g24|Deutschland besteht aus 16 Bundesländern, darunter drei Stadtstaaten: Berlin, Hamburg und Bremen.|Germany has 16 federal states, including three city-states: Berlin, Hamburg and Bremen.
+g25|Elsass-Lothringen gehörte bis 1918 zum Deutschen Reich und ist heute französisch. Es ist kein Bundesland.|Alsace-Lorraine belonged to the German Empire until 1918 and is French today. It is not a federal state.
+g26|Artikel 20 nennt Deutschland einen demokratischen und sozialen Bundesstaat.|Article 20 calls Germany a democratic and social federal state.
+g27|Deutschland ist ein Bundesstaat: Die Macht ist zwischen Bund und Ländern aufgeteilt.|Germany is a federal state: power is shared between the federation and the states.
+g28|Das wahlberechtigte Volk wählt den Bundestag direkt. Das ist das Prinzip der Volkssouveränität.|The eligible voters elect the Bundestag directly. This is the principle of popular sovereignty.
+g29|Der Adler (Bundesadler) ist das Wappentier der Bundesrepublik.|The eagle (Bundesadler) is the heraldic animal of the Federal Republic.
+g30|Zensur findet nicht statt (Art. 5). Pressezensur würde die Demokratie beschädigen und ist daher kein Merkmal von ihr.|There is no censorship (Art. 5). Press censorship would damage democracy, so it is no feature of it.
+g31|Eine Koalition ist ein Bündnis mehrerer Parteien, die zusammen eine Regierung bilden, weil keine allein die Mehrheit hat.|A coalition is an alliance of several parties forming a government together because none has a majority alone.
+g32|Die drei staatlichen Gewalten sind Legislative, Exekutive und Judikative. Die Presse gilt als „vierte Gewalt“, ist aber keine staatliche.|The three state powers are legislature, executive and judiciary. The press is called the “fourth estate” but is not a state power.
+g33|In Deutschland gibt es keine Staatskirche. Staat und Religionsgemeinschaften sind getrennt (Neutralität des Staates).|Germany has no state church. State and religious communities are separate (state neutrality).
+g34|Deutschland ist keine Monarchie, sondern eine Republik. Es gibt keinen König und keine Königin.|Germany is not a monarchy but a republic. There is no king or queen.
+g35|Die Sozialversicherung wird vor allem aus Sozialabgaben finanziert, die Arbeitnehmer und Arbeitgeber zahlen.|Social insurance is mainly financed by social contributions paid by employees and employers.
+g36|Die Krankenversicherung gehört zum Sozialversicherungssystem und sichert gegen Krankheitskosten ab.|Health insurance is part of the social insurance system and covers the cost of illness.
+g37|In den meisten Ländern heißt der Regierungschef Ministerpräsident. In den Stadtstaaten gibt es andere Titel, z. B. Regierender Bürgermeister in Berlin.|In most states the head of government is the Minister-President. City-states use other titles, e.g. Governing Mayor in Berlin.
+g38|Die Formulierung steht in Artikel 20: „demokratischer und sozialer Bundesstaat“.|The wording comes from Article 20: “democratic and social federal state”.
+g39|Jedes Bundesland hat eine eigene Regierung, einen eigenen Landtag (Parlament) und eine eigene Verfassung.|Each state has its own government, its own parliament (Landtag) and its own constitution.
+g40|Die Hymne beginnt mit „Einigkeit und Recht und Freiheit“. Gesungen wird heute nur die dritte Strophe.|The anthem begins “Einigkeit und Recht und Freiheit” (unity, justice and freedom). Only the third verse is sung today.
+g41|Mehrere Parteien bilden die Meinungsvielfalt der Bürger ab. Das gehört zur Demokratie.|Several parties reflect the variety of opinions among citizens. That is part of democracy.
+g42|Gesetze beschließt das Parlament, also der Bundestag (mit Mitwirkung des Bundesrats).|Laws are passed by parliament, i.e. the Bundestag (with the Bundesrat taking part).
+g43|Eine Partei kann nur vom Bundesverfassungsgericht verboten werden, wenn sie die freiheitliche demokratische Grundordnung bekämpft.|Only the Federal Constitutional Court can ban a party, and only if it fights against the free democratic order.
+g44|Der Bundespräsident wird nicht vom Volk, sondern von der Bundesversammlung gewählt.|The Federal President is not elected by the people but by the Federal Convention.
+g45|Die Pflegeversicherung ist ein Teil der Sozialversicherung, neben Kranken-, Renten-, Arbeitslosen- und Unfallversicherung.|Long-term care insurance is part of social insurance, alongside health, pension, unemployment and accident insurance.
+g46|Zu den Staatsaufgaben gehört die öffentliche Infrastruktur, etwa Straßen und Schulen.|Public infrastructure such as roads and schools is a state task.
+g47|Der Staat bezahlt keine Urlaubsreisen für alle Bürger. Das gehört nicht zu seinen Aufgaben.|The state does not pay holidays for all citizens. That is not one of its tasks.
+g48|Verfassungsorgane sind u. a. Bundestag, Bundesrat, Bundesregierung, Bundespräsident und Bundesverfassungsgericht. Eine „Bürgerversammlung“ gehört nicht dazu.|Constitutional bodies include the Bundestag, Bundesrat, federal government, Federal President and Constitutional Court. A “citizens’ assembly” is not one.
+g49|Schulpolitik ist Ländersache (Kulturhoheit der Länder). Deshalb unterscheiden sich Schulen je nach Bundesland.|Education policy is a matter for the states (cultural sovereignty). That is why schools differ by state.
+g50|Soziale Marktwirtschaft verbindet freien Wettbewerb mit sozialem Ausgleich und staatlicher Absicherung.|The social market economy combines free competition with social balance and state safety nets.
+g51|In einem Rechtsstaat darf nur der Staat nach Gesetz verhaften. Eine Privatpolizei darf das nicht ohne Grund.|In a state under the rule of law only the state may arrest, and only by law. A private police force may not do so for no reason.
+g52|Volkssouveränität: Alle Staatsgewalt geht vom Volke aus (Art. 20). Das Volk übt sie in Wahlen und Abstimmungen aus.|Popular sovereignty: all state authority comes from the people (Art. 20). The people exercise it through elections and votes.
+g53|Rechtsstaat heißt: Der Staat muss sich selbst an Gesetze halten.|Rule of law means the state itself must obey the law.
+g54|Gewalten sind Legislative, Exekutive und Judikative. Eine „Direktive“ ist keine Gewalt.|The powers are legislature, executive and judiciary. A “directive” is not a power.
+g55|Das Bild zeigt das Reichstagsgebäude in Berlin, den Sitz des Deutschen Bundestages.|The picture shows the Reichstag building in Berlin, the seat of the German Bundestag.
+g56|Das Ordnungsamt ist eine Behörde der Gemeindeverwaltung, z. B. für Meldewesen und öffentliche Ordnung.|The public order office (Ordnungsamt) is part of local government.
+g57|Der Bundestagspräsident kommt traditionell aus der stärksten Fraktion.|The Bundestag President traditionally comes from the largest parliamentary group.
+g58|Der Bundespräsident ernennt und entlässt die Bundesminister, auf Vorschlag des Bundeskanzlers.|The Federal President appoints and dismisses federal ministers on the Chancellor’s proposal.
+g59|Eine jüdische Gemeinde ist in Köln schon für das Jahr 321 belegt. Das sind etwa 1700 Jahre.|A Jewish community in Cologne is documented as early as the year 321. That is about 1700 years.
+g60|Bundestag und Bundesrat sind die gesetzgebenden Organe, also die Legislative.|The Bundestag and Bundesrat make laws, so they form the legislature.

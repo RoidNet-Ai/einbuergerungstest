@@ -1,0 +1,100 @@
+g201|Zur früheren DDR gehörten Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt und Thüringen (plus Ost-Berlin).|The former GDR covered Mecklenburg-Vorpommern, Brandenburg, Saxony, Saxony-Anhalt and Thuringia (plus East Berlin).
+g202|Die DDR gehörte im Kalten Krieg zum Ostblock und war Mitglied des Warschauer Pakts.|In the Cold War the GDR belonged to the Eastern bloc and was a member of the Warsaw Pact.
+g203|Die DDR hatte eine Planwirtschaft: Der Staat legte Produktion und Preise fest.|The GDR had a planned economy: the state set production and prices.
+g204|1990 traten die fünf ostdeutschen Länder der Bundesrepublik bei (Art. 23 alt). So entstand die Wiedervereinigung.|In 1990 the five eastern states joined the Federal Republic (old Art. 23). That was reunification.
+g205|Mit dem Beitritt gehören die neuen Länder auch zur Europäischen Union.|With accession the new states also belong to the European Union.
+g206|Stolpersteine sind Gedenksteine im Gehweg für Opfer des Nationalsozialismus, meist vor ihrem letzten frei gewählten Wohnort.|Stolpersteine (“stumbling stones”) are memorial plaques in the pavement for victims of National Socialism, usually at their last chosen home.
+g207|Die DDR war im Warschauer Pakt, dem Militärbündnis des Ostblocks.|The GDR was in the Warsaw Pact, the Eastern bloc’s military alliance.
+g208|Die Stasi war der Geheimdienst und die Geheimpolizei der DDR.|The Stasi was the GDR’s secret service and secret police.
+g209|Das DDR-Wappen zeigt Hammer und Zirkel im Ährenkranz. Das ist das Bild mit diesen drei Elementen.|The GDR coat of arms shows a hammer and compass in a wreath of rye. Pick the picture with these elements.
+g210|Am 17. Juni 1953 gab es in der DDR Streiks und einen Volksaufstand. Sowjetische Panzer schlugen ihn nieder.|On 17 June 1953 there were strikes and a popular uprising in the GDR. Soviet tanks crushed it.
+g211|Willy Brandt steht für die Ostverträge, also die Entspannungspolitik gegenüber Ostblock-Staaten (u. a. Moskau, Warschau).|Willy Brandt stands for the Eastern treaties, his détente policy towards Eastern bloc states (e.g. Moscow, Warsaw).
+g212|Der volle Name ist Bundesrepublik Deutschland.|The full name is Federal Republic of Germany (Bundesrepublik Deutschland).
+g213|Stand des Katalogs (2025): Deutschland hat etwa 84 Millionen Einwohner.|As of the 2025 catalogue: Germany has about 84 million inhabitants.
+g214|Die Bundesflagge ist Schwarz-Rot-Gold, von oben nach unten.|The federal flag is black-red-gold, from top to bottom.
+g215|Helmut Kohl war Kanzler bei der Wiedervereinigung 1990 und gilt als „Kanzler der Einheit“.|Helmut Kohl was Chancellor at reunification in 1990 and is called the “Chancellor of Unity”.
+g216|Im Plenarsaal des Bundestages hängt der Bundesadler, das Wappentier der Bundesrepublik.|The Bundesadler, the Republic’s heraldic eagle, hangs in the Bundestag’s chamber.
+g217|Die DDR bestand von 1949 bis 1990.|The GDR existed from 1949 to 1990.
+g218|Bei der Wiedervereinigung 1990 kamen fünf Länder neu hinzu.|Five states were added at reunification in 1990.
+g219|Die Grenzen von heute gelten seit 1990 (Zwei-plus-Vier-Vertrag).|Today’s borders have applied since 1990 (Two Plus Four Treaty).
+g220|Am 27. Januar 1945 befreite die Rote Armee das Vernichtungslager Auschwitz. Der Tag erinnert an die Opfer des Nationalsozialismus.|On 27 January 1945 the Red Army liberated the Auschwitz extermination camp. The day remembers the victims of National Socialism.
+g221|Das Schengener Abkommen erlaubt Reisen zwischen vielen europäischen Staaten ohne feste Passkontrollen an den Binnengrenzen.|The Schengen Agreement allows travel between many European states without routine passport checks at internal borders.
+g222|Die Schweiz grenzt im Süden an Deutschland.|Switzerland borders Germany to the south.
+g223|Polen grenzt im Osten an Deutschland.|Poland borders Germany to the east.
+g224|EU = Europäische Union.|EU = European Union.
+g225|Auch in Österreich spricht man mehrheitlich Deutsch.|German is the main language in Austria as well.
+g226|Die EU-Flagge ist blau mit einem Kreis aus zwölf goldenen Sternen.|The EU flag is blue with a circle of twelve golden stars.
+g227|Dänemark grenzt im Norden an Deutschland.|Denmark borders Germany to the north.
+g228|Der Beitritt der DDR 1990 heißt Wiedervereinigung (Tag der Deutschen Einheit: 3. Oktober).|The GDR’s accession in 1990 is called reunification (German Unity Day: 3 October).
+g229|Luxemburg grenzt im Westen an Deutschland.|Luxembourg borders Germany to the west.
+g230|Das Europäische Parlament wird alle fünf Jahre gewählt.|The European Parliament is elected every five years.
+g231|Europäische Integration ist der Zusammenschluss europäischer Staaten, heute in der EU.|European integration is the union of European states, today in the EU.
+g232|Bei der Europawahl werden die Abgeordneten des Europäischen Parlaments gewählt.|The European election chooses the members of the European Parliament.
+g233|Tschechien grenzt im Osten an Deutschland.|The Czech Republic borders Germany to the east.
+g234|Das Europäische Parlament hat seinen offiziellen Sitz in Straßburg.|The European Parliament’s official seat is Strasbourg.
+g235|Mitterrand und Kohl hielten 1984 in Verdun Händchen. Das Bild steht für Versöhnung, Frieden und Sicherheit in der EU.|Mitterrand and Kohl held hands in Verdun in 1984. The picture stands for reconciliation, peace and security in the EU.
+g236|Die EU hat 27 Mitgliedstaaten (seit dem Austritt des Vereinigten Königreichs 2020).|The EU has 27 member states (since the UK left in 2020).
+g237|Die Römischen Verträge (1957) gründeten die Europäische Wirtschaftsgemeinschaft (EWG).|The Treaties of Rome (1957) founded the European Economic Community (EEC).
+g238|Das Europäische Parlament tagt in Straßburg, Luxemburg und Brüssel.|The European Parliament works in Strasbourg, Luxembourg and Brussels.
+g239|Die Römischen Verträge von 1957 begründeten die EWG.|The 1957 Treaties of Rome created the EEC.
+g240|Euro-Bargeld gibt es seit 2002 (1. Januar).|Euro cash has existed since 2002 (1 January).
+g241|Elterngeld muss man schriftlich bei der Elterngeldstelle beantragen.|Parental allowance must be applied for in writing at the Elterngeld office.
+g242|Über den Kindergartenbesuch entscheiden die Eltern. Es gibt keine Kindergartenpflicht.|Parents decide on kindergarten. It is not compulsory.
+g243|Eine Demonstration muss man vorher bei der Behörde anmelden (Versammlungsgesetz).|A demonstration must be registered with the authorities beforehand (Assembly Act).
+g244|Für ein Studium braucht man normalerweise das Abitur (allgemeine Hochschulreife).|You normally need the Abitur (general university entrance qualification) to study.
+g245|Mit 13 ist man ein Kind. Eine Partnerschaft mit einem Erwachsenen ist verboten und strafbar.|At 13 someone is a child. A relationship with an adult is forbidden and a crime.
+g246|Volljährig ist man mit 18 Jahren.|You come of age at 18.
+g247|Der besondere Schutz vor und nach der Geburt heißt Mutterschutz.|The special protection before and after birth is called maternity protection (Mutterschutz).
+g248|Für die Erziehung sind in erster Linie die Eltern zuständig (Art. 6 Grundgesetz).|Parents are primarily responsible for upbringing (Art. 6 Basic Law).
+g249|Hauptverantwortlich für die Erziehung sind die Eltern.|Parents are mainly responsible for bringing up children.
+g250|Gute Ausbildung verbessert die Chancen auf einen gut bezahlten Job.|Good education and training improve the chances of a well-paid job.
+g251|Gewalt gegen Kinder ist verboten. Kinder haben ein Recht auf gewaltfreie Erziehung (§ 1631 BGB).|Violence against children is forbidden. Children have a right to a non-violent upbringing (§ 1631 Civil Code).
+g252|In Deutschland gilt die Einehe. Man darf nur mit einer Person verheiratet sein.|Germany allows only one marriage at a time (monogamy).
+g253|Nach einem Umzug meldet man sich beim Einwohnermeldeamt an, in der Regel innerhalb von zwei Wochen.|After moving you register at the residents’ registration office, normally within two weeks.
+g254|Trennungsjahr: Die Ehegatten leben mindestens ein Jahr getrennt. Danach ist die Scheidung in der Regel möglich.|Separation year: the spouses live apart for at least a year. After that divorce is usually possible.
+g255|Bei Erziehungsproblemen hilft das Jugendamt.|The youth welfare office (Jugendamt) helps with parenting problems.
+g256|Für ein Restaurant braucht man eine Gaststättenerlaubnis (Gewerbe) von der zuständigen Behörde.|A restaurant needs a licence (Gaststättenerlaubnis) from the competent authority.
+g257|Das Abitur kann man als Erwachsene am Abendgymnasium nachholen.|Adults can make up the Abitur at an evening grammar school (Abendgymnasium).
+g258|Das Jugendamt kann ein Kind bei Gefahr (Gewalt, Vernachlässigung) aus der Familie nehmen.|The youth welfare office can take a child out of the family if it is in danger (violence, neglect).
+g259|Das BIZ hilft bei Berufswahl und Ausbildungsplatz- bzw. Lehrstellensuche.|The BIZ helps with career choice and finding apprenticeships.
+g260|Für Kinder gilt in der Schule Anwesenheitspflicht (Schulpflicht).|Children must attend school (compulsory schooling).
+g261|Mit 30 kann man das Abitur am Abendgymnasium nachholen.|At 30 you can make up the Abitur at an evening grammar school.
+g262|Gleichbehandlung: Niemand darf wegen Behinderung, Herkunft, Geschlecht, Religion u. a. benachteiligt werden (Art. 3, AGG).|Equal treatment: nobody may be disadvantaged because of disability, origin, gender, religion and so on (Art. 3, AGG).
+g263|Ab 14 ist man strafmündig. Jugendliche werden bei Straftaten nach dem Jugendstrafrecht bestraft.|From 14 you can be held criminally responsible. Young offenders are punished under juvenile criminal law.
+g264|Zu Karneval/Fasching tragen die Menschen Kostüme und Masken, besonders am Rosenmontag.|At carnival people wear costumes and masks, especially on Rosenmontag.
+g265|Wer heiraten will, geht zuerst zum Standesamt. Die Ehe ist eine standesamtliche Zeremonie.|To marry you first go to the registry office (Standesamt). Civil marriage is the legal one.
+g266|Die gesetzliche Nachtruhe beginnt um 22 Uhr.|Legal quiet hours begin at 10 pm.
+g267|Mit 22 ist die Tochter volljährig und entscheidet selbst, wo und mit wem sie lebt.|At 22 the daughter is an adult and decides herself where and with whom she lives.
+g268|Die Theorieprüfung gibt es in vielen Sprachen. Das erleichtert die Prüfung für Nicht-Muttersprachler.|The theory test is available in many languages, which helps non-native speakers.
+g269|Ab drei Jahren besteht ein Rechtsanspruch auf einen Kindergartenplatz.|From age three there is a legal right to a kindergarten place.
+g270|Die Volkshochschule bietet Weiterbildung für Erwachsene (Kurse, Sprachkurse).|The Volkshochschule offers adult education (courses, language courses).
+g271|Zu Weihnachten schmückt man einen Tannenbaum.|At Christmas people decorate a fir tree.
+g272|Mit zwei Frauen gleichzeitig verheiratet zu sein, ist verboten (Doppelehe).|Being married to two women at once is forbidden (bigamy).
+g273|Bei Erziehungsproblemen geht man zum Jugendamt.|With parenting problems you go to the Jugendamt.
+g274|Das Briefgeheimnis (Art. 10 Grundgesetz) schützt fremde Post vor Öffnung.|Secrecy of correspondence (Art. 10 Basic Law) protects other people’s mail from being opened.
+g275|Für eine Scheidung braucht man mindestens einen Anwalt, der den Antrag beim Familiengericht stellt.|For a divorce at least one spouse needs a lawyer to file the petition at the family court.
+g276|Bei schlechter Behandlung kann man sich beim Behördenleiter beschweren.|If treated badly you can complain to the head of the authority.
+g277|Eine Ablehnung, weil sie Mutter ist, ist Diskriminierung (AGG).|Rejecting her because she is a mother is discrimination (AGG).
+g278|Eine Ablehnung wegen des Rollstuhls ist Diskriminierung.|Rejecting him because of the wheelchair is discrimination.
+g279|Die Hausordnung nennt Regeln, die alle Bewohner einhalten müssen (z. B. Ruhezeiten, Reinigung).|House rules list rules every resident must follow (e.g. quiet hours, cleaning).
+g280|Gegen einen falschen Steuerbescheid legt man Einspruch beim Finanzamt ein, meist binnen eines Monats.|You object to a wrong tax assessment with the tax office, usually within one month.
+g281|Das Verwehren des Zutritts wegen Hautfarbe verstößt gegen die Gleichbehandlung (Art. 3).|Refusing entry because of skin colour violates equal treatment (Art. 3).
+g282|Wahlhelfer: Deutsche müssen dieses Ehrenamt übernehmen, wenn sie dazu aufgefordert werden.|Election helper: German citizens must take this voluntary-looking office if asked.
+g283|Gegen eine falsche Behördenrechnung legt man Widerspruch bei der Behörde ein.|You object to a wrong bill from an authority by filing an objection (Widerspruch) with it.
+g284|Berufliche Anforderungen ändern sich schnell. Deshalb muss man lebenslang weiterlernen.|Job requirements change quickly. That is why you need to keep learning all your life.
+g285|Die Umsatzsteuer zahlt man beim Einkaufen, nicht vom Gehalt. Lohnsteuer und Sozialabgaben gehen vom Gehalt ab.|VAT is paid when buying things, not from pay. Income tax and social contributions come out of your pay.
+g286|Der Betriebsrat vertritt die Beschäftigten gegenüber dem Arbeitgeber.|The works council represents employees towards the employer.
+g287|Beim Kündigen muss man die Kündigungsfrist beachten.|When resigning you must observe the notice period.
+g288|Aus den NS-Verbrechen an den Juden folgt Deutschlands besondere Verantwortung für Israel.|Germany’s special responsibility for Israel comes from the Nazi crimes against Jews.
+g289|Wird er wegen der Hautfarbe abgelehnt, ist das Diskriminierung.|Being rejected because of skin colour is discrimination.
+g290|Ein defektes Gerät kann man beim Händler reklamieren (Gewährleistung).|You can make a complaint to the seller about a faulty device (warranty).
+g291|Die Kirchensteuer hängt an der Einkommen- und Lohnsteuer. Deshalb fragt das Finanzamt nach der Konfession.|Church tax is tied to income and wage tax. That is why the tax office asks about denomination.
+g292|Religiöse Toleranz: Jeder darf glauben, was er möchte.|Religious tolerance: everyone may believe what they want.
+g293|Zu Ostern bemalt man Eier.|At Easter people paint eggs.
+g294|Pfingsten ist ein christliches Fest, 50 Tage nach Ostern.|Pentecost is a Christian holiday, 50 days after Easter.
+g295|Das Christentum hat die europäische und deutsche Kultur geprägt.|Christianity shaped European and German culture.
+g296|Die vier Wochen vor Weihnachten heißen Adventszeit.|The four weeks before Christmas are called Advent.
+g297|Die meisten Migranten stammen aus der Türkei (Stand des Katalogs).|Most migrants came from Turkey (as of the catalogue).
+g298|In der DDR lebten vor allem Vertragsarbeiter aus Vietnam, Polen und Mosambik.|In the GDR the foreign contract workers came mainly from Vietnam, Poland and Mozambique.
+g299|Die in den 1950er- und 60er-Jahren angeworbenen Arbeitskräfte hießen Gastarbeiter.|The workers recruited in the 1950s and 60s were called “guest workers” (Gastarbeiter).
+g300|Das erste Anwerbeabkommen schloss die Bundesrepublik 1955 mit Italien.|The first recruitment agreement was signed with Italy in 1955.

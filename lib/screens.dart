@@ -372,6 +372,40 @@ class QuestionCard extends StatelessWidget {
                 ),
               ),
             ),
+        if (reveal && q.explain['de'] != null) ...[
+          const SizedBox(height: 4),
+          Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: const Color(0xFF1A1D25),
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(color: gold.withValues(alpha: 0.5)),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(children: [
+                  const Icon(Icons.lightbulb_outline, color: gold, size: 18),
+                  const SizedBox(width: 6),
+                  Text(_t(store, 'why'),
+                      style: const TextStyle(color: gold, fontWeight: FontWeight.w700)),
+                ]),
+                const SizedBox(height: 6),
+                Text(q.explain['de']!, style: const TextStyle(fontSize: 15, height: 1.35)),
+                if (store.showHelp && q.explain[store.help] != null)
+                  Directionality(
+                    textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
+                    child: Padding(
+                      padding: const EdgeInsets.only(top: 6),
+                      child: Text(q.explain[store.help]!,
+                          style: const TextStyle(
+                              color: Colors.white60, fontSize: 14, height: 1.35)),
+                    ),
+                  ),
+              ],
+            ),
+          ),
+        ],
       ],
     );
   }

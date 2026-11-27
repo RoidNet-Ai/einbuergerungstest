@@ -83,6 +83,7 @@ const _s = <String, Map<String, String>>{
   'goalDone': {'de': 'Tagesziel erreicht', 'en': 'Daily goal reached', 'ar': 'تحقق الهدف اليومي', 'tr': 'Günlük hedef tamam', 'ru': 'Цель дня выполнена'},
   'dailyGoal': {'de': 'Tagesziel (Fragen)', 'en': 'Daily goal (questions)', 'ar': 'الهدف اليومي (أسئلة)', 'tr': 'Günlük hedef (soru)', 'ru': 'Цель на день (вопросов)'},
   'bookmark': {'de': 'Merken', 'en': 'Bookmark', 'ar': 'حفظ', 'tr': 'Yer imi', 'ru': 'В закладки'},
+  'why': {'de': 'Warum?', 'en': 'Why?', 'ar': 'لماذا؟', 'tr': 'Neden?', 'ru': 'Почему?'},
   'question': {'de': 'Frage', 'en': 'Question', 'ar': 'سؤال', 'tr': 'Soru', 'ru': 'Вопрос'},
   'quit': {'de': 'Beenden?', 'en': 'Quit?', 'ar': 'إنهاء؟', 'tr': 'Çıkılsın mı?', 'ru': 'Выйти?'},
   'time': {'de': 'Zeit abgelaufen', 'en': 'Time is up', 'ar': 'انتهى الوقت', 'tr': 'Süre doldu', 'ru': 'Время вышло'},

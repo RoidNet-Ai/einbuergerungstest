@@ -44,4 +44,11 @@ void main() {
       expect(q.help.keys.toSet(), {'en', 'ar', 'tr', 'ru'}, reason: q.id);
     }
   });
+
+  test('all 300 general questions have DE and EN explanations', () {
+    for (final q in bank.general) {
+      expect(q.explain['de'], isNotNull, reason: q.id);
+      expect(q.explain['en'], isNotNull, reason: q.id);
+    }
+  });
 }
