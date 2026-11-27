@@ -87,6 +87,8 @@ void main() {
       await t.pumpAndSettle();
 
       // topics
+      await t.ensureVisible(find.byIcon(Icons.category));
+      await t.pumpAndSettle();
       await t.tap(find.byIcon(Icons.category));
       await t.pumpAndSettle();
       await _shot(t, lang, '3_topics');

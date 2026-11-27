@@ -15,6 +15,8 @@ class Store extends ChangeNotifier {
       m.forEach((k, v) => _boxes[k] = v as int);
     }
     _exams = _p.getStringList('exams') ?? [];
+    _marks = (_p.getStringList('bookmarks') ?? []).toSet();
+    _days = _p.getStringList('days') ?? [];
   }
 
   final SharedPreferences _p;
@@ -22,6 +24,8 @@ class Store extends ChangeNotifier {
   final Pro pro;
   final Map<String, int> _boxes = {};
   List<String> _exams = [];
+  Set<String> _marks = {};
+  List<String> _days = []; // 'yyyy-mm-dd:count'
 
   static const maxBox = 4;
   static const _weight = [0.2, 0.45, 0.65, 0.8, 0.92];
@@ -62,6 +66,7 @@ class Store extends ChangeNotifier {
   Future<void> record(Question q, bool ok) async {
     final b = _boxes[q.id] ?? 0;
     _boxes[q.id] = ok ? (b + 1).clamp(0, maxBox) : 0;
+    _countToday();
     await _p.setString('boxes', jsonEncode(_boxes));
     notifyListeners();
   }
@@ -99,9 +104,70 @@ class Store extends ChangeNotifier {
     return l.take(count).toList();
   }
 
+  // ── Mistake notebook: questions whose latest answer was wrong. ──
+  List<Question> get mistakes =>
+      bank.all.where((q) => _boxes[q.id] == 0).toList();
+
+  // ── Bookmarks ──
+  bool isMarked(String id) => _marks.contains(id);
+  List<Question> get bookmarks => bank.all.where((q) => _marks.contains(q.id)).toList();
+  Future<void> toggleMark(String id) async {
+    _marks.contains(id) ? _marks.remove(id) : _marks.add(id);
+    await _p.setStringList('bookmarks', _marks.toList());
+    notifyListeners();
+  }
+
+  // ── Daily goal and streak (days with at least one answer). ──
+  static String _key(DateTime d) =>
+      '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+  int get dailyGoal => _p.getInt('daily_goal') ?? 10;
+  Future<void> setDailyGoal(int n) async {
+    await _p.setInt('daily_goal', n);
+    notifyListeners();
+  }
+
+  void _countToday() {
+    final k = _key(DateTime.now());
+    final i = _days.indexWhere((e) => e.startsWith('$k:'));
+    final n = i < 0 ? 0 : int.parse(_days[i].split(':')[1]);
+    if (i < 0) {
+      _days.add('$k:1');
+    } else {
+      _days[i] = '$k:${n + 1}';
+    }
+    if (_days.length > 400) _days = _days.sublist(_days.length - 400);
+    _p.setStringList('days', _days);
+  }
+
+  int get answeredToday {
+    final k = _key(DateTime.now());
+    for (final e in _days) {
+      if (e.startsWith('$k:')) return int.parse(e.split(':')[1]);
+    }
+    return 0;
+  }
+
+  /// Consecutive days with practice, ending today (or yesterday if today is
+  /// still empty, so the streak is not lost before the day is over).
+  int get streak {
+    final set = _days.map((e) => e.split(':')[0]).toSet();
+    var d = DateTime.now();
+    if (!set.contains(_key(d))) d = d.subtract(const Duration(days: 1));
+    var n = 0;
+    while (set.contains(_key(d))) {
+      n++;
+      d = d.subtract(const Duration(days: 1));
+    }
+    return n;
+  }
+
   Future<void> reset() async {
     _boxes.clear();
     _exams = [];
+    _marks = {};
+    _days = [];
+    await _p.remove('bookmarks');
+    await _p.remove('days');
     await _p.remove('boxes');
     await _p.remove('exams');
     notifyListeners();

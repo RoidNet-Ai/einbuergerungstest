@@ -90,6 +90,11 @@ class HomeScreen extends StatelessWidget {
                                 style: const TextStyle(color: Colors.white70)),
                             Text(store.state,
                                 style: const TextStyle(color: Colors.white54)),
+                            Text(
+                                store.answeredToday >= store.dailyGoal
+                                    ? '${_t(store, 'goalDone')} · ${store.streak} ${_t(store, 'streak')}'
+                                    : '${store.answeredToday}/${store.dailyGoal} ${_t(store, 'today')} · ${store.streak} ${_t(store, 'streak')}',
+                                style: const TextStyle(color: gold, fontSize: 13)),
                             if (store.daysLeft != null)
                               Text('${store.daysLeft} ${_t(store, 'daysLeft')}',
                                   style: const TextStyle(color: Colors.white54)),
@@ -114,6 +119,20 @@ class HomeScreen extends StatelessWidget {
                             [...store.bank.general, ...?store.bank.byState[store.state]],
                             20),
                       ))),
+              _Tile(Icons.edit_note, _t(store, 'notebook'),
+                  '${store.mistakes.length} · ${_t(store, 'notebookSub')}',
+                  onTap: () => _go(
+                      context,
+                      QuizScreen(store,
+                          title: _t(store, 'notebook'),
+                          questions: store.mistakes..shuffle()))),
+              _Tile(Icons.bookmark, _t(store, 'bookmarks'),
+                  '${store.bookmarks.length} · ${_t(store, 'bookmarkSub')}',
+                  onTap: () => _go(
+                      context,
+                      QuizScreen(store,
+                          title: _t(store, 'bookmarks'),
+                          questions: store.bookmarks))),
               _Tile(Icons.category, _t(store, 'topics'), null,
                   onTap: () => _go(context, TopicsScreen(store))),
               _Tile(Icons.location_city, _t(store, 'stateQ'), store.state,
@@ -392,13 +411,25 @@ class _QuizScreenState extends State<QuizScreen> {
   @override
   Widget build(BuildContext context) {
     if (widget.questions.isEmpty) {
-      return Scaffold(appBar: AppBar(title: Text(widget.title)));
+      return Scaffold(
+          appBar: AppBar(title: Text(widget.title)),
+          body: Center(
+              child: Text(_t(s, 'emptyList'),
+                  style: const TextStyle(color: Colors.white60))));
     }
     final revealed = picked != null;
     return Scaffold(
       appBar: AppBar(
         title: Text('${widget.title} · ${i + 1}/${widget.questions.length}'),
         actions: [
+          IconButton(
+              tooltip: _t(s, 'bookmark'),
+              icon: Icon(s.isMarked(q.id) ? Icons.bookmark : Icons.bookmark_border,
+                  color: s.isMarked(q.id) ? gold : null),
+              onPressed: () async {
+                await s.toggleMark(q.id);
+                if (mounted) setState(() {});
+              }),
           IconButton(
               tooltip: _t(s, 'listen'),
               icon: const Icon(Icons.volume_up),
