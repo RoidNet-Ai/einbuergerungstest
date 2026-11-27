@@ -42,21 +42,24 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   String t(String k) => tr(widget.ui, k);
 
-  // Order: weekly (decoy), monthly/yearly (highlighted), lifetime (anchor).
-  static int _rank(Package p) => switch (p.packageType) {
-        PackageType.weekly => 0,
-        PackageType.monthly => 1,
-        PackageType.twoMonth || PackageType.threeMonth || PackageType.sixMonth => 1,
-        PackageType.annual => 2,
-        PackageType.lifetime => 3,
-        _ => 1,
-      };
+  // Kind comes from the product id (catalog: pass_1week, pass_1month,
+  // pro_lifetime[_welcome]); package ids are custom for the passes.
+  static String _kind(Package p) {
+    final id = p.storeProduct.identifier;
+    if (id.contains('lifetime') || p.packageType == PackageType.lifetime) return 'life';
+    if (id.contains('1week') || p.packageType == PackageType.weekly) return 'week';
+    if (id.contains('1day')) return 'day';
+    if (id.contains('1month') || p.packageType == PackageType.monthly) return 'month';
+    return 'other';
+  }
+
+  // Order: week, month, lifetime (default, highlighted).
+  static int _rank(Package p) =>
+      const {'day': 0, 'week': 1, 'month': 2, 'life': 3, 'other': 2}[_kind(p)]!;
 
   Package? _highlight(List<Package> l) {
-    for (final type in [PackageType.annual, PackageType.monthly]) {
-      for (final p in l) {
-        if (p.packageType == type) return p;
-      }
+    for (final p in l) {
+      if (_kind(p) == 'life') return p;
     }
     return l.isEmpty ? null : l.first;
   }
@@ -75,32 +78,21 @@ class _PaywallScreenState extends State<PaywallScreen> {
     });
   }
 
-  String _title(Package p) => switch (p.packageType) {
-        PackageType.weekly => t('planWeek'),
-        PackageType.monthly => t('planMonth'),
-        PackageType.annual => t('planYear'),
-        PackageType.lifetime => t('planLife'),
+  String _title(Package p) => switch (_kind(p)) {
+        'week' => t('planWeek'),
+        'month' => t('planMonth'),
+        'life' => t('planLife'),
         _ => p.storeProduct.title.split('(').first.trim(),
       };
 
-  /// Honest per-week equivalent for longer plans.
+  /// Honest per-week equivalent for the month pass.
   String? _perWeek(Package p) {
-    final weeks = switch (p.packageType) {
-      PackageType.monthly => 4.345,
-      PackageType.annual => 52.18,
-      _ => 0.0,
-    };
-    if (weeks == 0) return null;
-    final v = p.storeProduct.price / weeks;
+    if (_kind(p) != 'month') return null;
+    final v = p.storeProduct.price / 4.345;
     return '${p.storeProduct.currencyCode} ${v.toStringAsFixed(2)} / ${t('perWeek')}';
   }
 
-  String? _trial(Package p) {
-    if (p.packageType != PackageType.annual) return null;
-    final intro = p.storeProduct.introductoryPrice;
-    if (intro == null || intro.price != 0) return null;
-    return t('trialNote').replaceAll('{price}', p.storeProduct.priceString);
-  }
+  String? _trial(Package p) => null; // no trial products in this catalog
 
   Future<void> _run(Future<String?> Function() f) async {
     setState(() {

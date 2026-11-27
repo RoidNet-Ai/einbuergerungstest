@@ -9,8 +9,10 @@ class AppConfig {
 
   /// Product ids to create in the stores and attach in RevenueCat.
   static const productIds = [
-    'com.roidnet.einbuergerungstest.pro_month',
+    'com.roidnet.einbuergerungstest.pass_1week',
+    'com.roidnet.einbuergerungstest.pass_1month',
     'com.roidnet.einbuergerungstest.pro_lifetime',
+    'com.roidnet.einbuergerungstest.pro_lifetime_welcome',
   ];
 
   static const _rcAndroid = String.fromEnvironment('RC_ANDROID_KEY');
