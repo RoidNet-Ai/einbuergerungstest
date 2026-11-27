@@ -43,7 +43,7 @@ class Question {
 
   factory Question.fromJson(Map<String, dynamic> j) {
     final help = <String, ({String q, List<String> o})>{};
-    for (final l in const ['en', 'ar', 'tr']) {
+    for (final l in const ['en', 'ar', 'tr', 'ru']) {
       final h = j[l];
       if (h is Map) {
         help[l] = (

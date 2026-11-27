@@ -41,7 +41,7 @@ void main() {
 
   test('general questions carry EN/AR/TR help', () {
     for (final q in bank.general) {
-      expect(q.help.keys.toSet(), {'en', 'ar', 'tr'}, reason: q.id);
+      expect(q.help.keys.toSet(), {'en', 'ar', 'tr', 'ru'}, reason: q.id);
     }
   });
 }

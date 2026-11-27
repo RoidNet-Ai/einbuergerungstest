@@ -605,7 +605,7 @@ class SettingsScreen extends StatelessWidget {
             _Drop(
               label: _t(store, 'helpLang'),
               value: store.help,
-              items: {'off': _t(store, 'off'), 'en': 'English', 'ar': 'العربية', 'tr': 'Türkçe'},
+              items: {'off': _t(store, 'off'), 'en': 'English', 'ar': 'العربية', 'tr': 'Türkçe', 'ru': 'Русский'},
               onChanged: (v) => store.set('help', v),
             ),
             Padding(

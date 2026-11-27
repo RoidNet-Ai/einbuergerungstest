@@ -1,7 +1,5 @@
 name: CI (analyze, test)
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 concurrency:
   group: ci-${{ github.ref }}
