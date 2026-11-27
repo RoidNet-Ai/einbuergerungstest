@@ -18,6 +18,7 @@ Future<void> main() async {
   final pro = Pro(prefs);
   runApp(EinbuergerungApp(Store(prefs, bank, pro)));
   unawaited(pro.init());
+  AppLifecycleListener(onResume: pro.refresh);
 }
 
 final _navKey = GlobalKey<NavigatorState>();

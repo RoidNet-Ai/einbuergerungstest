@@ -11,13 +11,23 @@ import 'config.dart';
 /// "pro" entitlement (RevenueCat). Offerings are fetched dynamically, so
 /// product ids and prices can be changed in the dashboards later.
 class Pro extends ChangeNotifier {
-  Pro(this._prefs) : _isPro = _prefs.getBool('pro') ?? false;
+  Pro(this._prefs)
+      : _passExpiry = _prefs.getInt('passExpiry') ?? 0,
+        _durable = _prefs.getBool('proDurable') ?? false {
+    _isPro = _durable || _passExpiry > DateTime.now().millisecondsSinceEpoch;
+  }
 
   /// Inert instance for tests: never touches the network.
-  Pro.disabled(this._prefs) : _isPro = false, _disabled = true;
+  Pro.disabled(this._prefs)
+      : _isPro = false,
+        _disabled = true,
+        _passExpiry = 0,
+        _durable = false;
 
   final SharedPreferences _prefs;
-  bool _isPro;
+  bool _isPro = false;
+  int _passExpiry;
+  bool _durable;
   bool _disabled = false;
   bool _ready = false;
 
@@ -37,14 +47,70 @@ class Pro extends ChangeNotifier {
     }
   }
 
+  /// Days of access per pass product (suffix of the product id). Passes are
+  /// non-renewing: iOS non-renewing subscriptions carry no duration and
+  /// RevenueCat never expires them, so expiry is computed here from the
+  /// purchase date: purchase date + pass days.
+  static int? passDays(String productId) {
+    final id = productId.split(':').first;
+    if (id.endsWith('pass_1day')) return 1;
+    if (id.endsWith('pass_1week')) return 7;
+    if (id.endsWith('pass_1month')) return 30;
+    return null;
+  }
+
+  /// Latest pass expiry in ms since epoch (0 = none). Pure, for tests.
+  static int passExpiryMs(Iterable<(String, DateTime)> purchases) {
+    var best = 0;
+    for (final (id, at) in purchases) {
+      final d = passDays(id);
+      if (d == null) continue;
+      final e = at.add(Duration(days: d)).millisecondsSinceEpoch;
+      if (e > best) best = e;
+    }
+    return best;
+  }
+
   void _apply(CustomerInfo info) {
-    final active = info.entitlements.active.containsKey(AppConfig.entitlement);
+    // Passes: purchase date + days, kept locally (survives offline).
+    final tx = <(String, DateTime)>[];
+    for (final t in info.nonSubscriptionTransactions) {
+      final at = DateTime.tryParse(t.purchaseDate);
+      if (at != null) tx.add((t.productIdentifier, at));
+    }
+    final stored = _prefs.getInt('passExpiry') ?? 0;
+    final fresh = passExpiryMs(tx);
+    if (fresh > stored) {
+      _passExpiry = fresh;
+      _prefs.setInt('passExpiry', fresh);
+    }
+    // Entitlement counts only when it comes from a product that is not a
+    // pass (lifetime, or a subscription added later).
+    final ent = info.entitlements.active[AppConfig.entitlement];
+    final entPro = ent != null && passDays(ent.productIdentifier) == null;
+    final life = tx.any((t) => t.$1.endsWith('pro_lifetime'));
+    _durable = entPro || life;
+    _prefs.setBool('proDurable', _durable);
+    _refresh();
+  }
+
+  /// Re-evaluate time-based expiry (call on app resume).
+  void refresh() => _refresh();
+
+  void _refresh() {
+    final now = DateTime.now().millisecondsSinceEpoch;
+    final active = _durable || _passExpiry > now;
     if (active != _isPro) {
       _isPro = active;
       _prefs.setBool('pro', active);
       notifyListeners();
     }
   }
+
+  /// When the current pass ends, or null (no pass / lifetime).
+  DateTime? get passEndsAt => !_durable && _passExpiry > DateTime.now().millisecondsSinceEpoch
+      ? DateTime.fromMillisecondsSinceEpoch(_passExpiry)
+      : null;
 
   /// [id] null = current offering; 'welcome' = one-time welcome offer
   /// (an offering with that identifier in RevenueCat; absent = no offer).
