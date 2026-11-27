@@ -5,10 +5,20 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data.dart';
 import 'main.dart' show crimson, gold;
+import 'monetization.dart';
+import 'paywall.dart';
 import 'store.dart';
 import 'strings.dart';
 
 String _t(Store s, String k) => tr(s.ui, k);
+
+/// Value-moment paywall: once, after the first finished quiz or exam.
+void _valueMoment(BuildContext context, Store s) {
+  if (s.paywallSeen) return;
+  s.markPaywallSeen();
+  showPaywall(context, s.pro, s.ui,
+      welcomeSeen: s.welcomeSeen, markWelcomeSeen: s.markWelcomeSeen);
+}
 
 // ───────────────────────── Home ─────────────────────────
 
@@ -22,7 +32,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListenableBuilder(
-      listenable: store,
+      listenable: Listenable.merge([store, store.pro]),
       builder: (context, _) {
         final pct = (store.readiness * 100).round();
         return Scaffold(
@@ -36,6 +46,7 @@ class HomeScreen extends StatelessWidget {
               ),
             ],
           ),
+          bottomNavigationBar: SafeArea(child: AdBanner(store.pro)),
           body: ListView(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
             children: [
@@ -79,6 +90,9 @@ class HomeScreen extends StatelessWidget {
                                 style: const TextStyle(color: Colors.white70)),
                             Text(store.state,
                                 style: const TextStyle(color: Colors.white54)),
+                            if (store.daysLeft != null)
+                              Text('${store.daysLeft} ${_t(store, 'daysLeft')}',
+                                  style: const TextStyle(color: Colors.white54)),
                           ],
                         ),
                       ),
@@ -111,6 +125,11 @@ class HomeScreen extends StatelessWidget {
                         questions: store.queue(
                             store.bank.byState[store.state] ?? const [], 10),
                       ))),
+              if (!store.pro.isPro && store.pro.billingAvailable)
+                _Tile(Icons.workspace_premium, _t(store, 'removeAds'), null,
+                    onTap: () => showPaywall(context, store.pro, store.ui,
+                        welcomeSeen: store.welcomeSeen,
+                        markWelcomeSeen: store.markWelcomeSeen)),
               const SizedBox(height: 16),
               Text(_t(store, 'disclaimer'),
                   style: const TextStyle(color: Colors.white38, fontSize: 12)),
@@ -359,7 +378,9 @@ class _QuizScreenState extends State<QuizScreen> {
 
   void _next() {
     if (i + 1 >= widget.questions.length) {
-      Navigator.of(context).pop();
+      final nav = Navigator.of(context);
+      nav.pop();
+      _valueMoment(nav.context, s);
       return;
     }
     setState(() {
@@ -480,7 +501,10 @@ class _ExamScreenState extends State<ExamScreen> {
       if (answers[k] != null) await s.record(qs[k], answers[k] == qs[k].answer);
     }
     await s.addExam(correct);
-    if (mounted) setState(() {});
+    if (mounted) {
+      setState(() {});
+      _valueMoment(context, s);
+    }
   }
 
   @override

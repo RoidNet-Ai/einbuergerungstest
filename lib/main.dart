@@ -1,7 +1,12 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'data.dart';
+import 'monetization.dart';
+import 'onboarding.dart';
+import 'paywall.dart';
 import 'screens.dart';
 import 'store.dart';
 import 'strings.dart';
@@ -10,8 +15,12 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final prefs = await SharedPreferences.getInstance();
   final bank = await Bank.load();
-  runApp(EinbuergerungApp(Store(prefs, bank)));
+  final pro = Pro(prefs);
+  runApp(EinbuergerungApp(Store(prefs, bank, pro)));
+  unawaited(pro.init());
 }
+
+final _navKey = GlobalKey<NavigatorState>();
 
 const ink = Color(0xFF14161C);
 const gold = Color(0xFFF2B705);
@@ -59,7 +68,18 @@ class EinbuergerungApp extends StatelessWidget {
               store.ui == 'ar' ? TextDirection.rtl : TextDirection.ltr,
           child: child!,
         ),
-        home: HomeScreen(store),
+        home: store.onboarded
+            ? HomeScreen(store)
+            : OnboardingScreen(store, onDone: () async {
+                await store.setOnboarded();
+                final ctx = _navKey.currentContext;
+                if (ctx != null && ctx.mounted) {
+                  showPaywall(ctx, store.pro, store.ui,
+                      welcomeSeen: store.welcomeSeen,
+                      markWelcomeSeen: store.markWelcomeSeen);
+                }
+              }),
+        navigatorKey: _navKey,
       ),
     );
   }

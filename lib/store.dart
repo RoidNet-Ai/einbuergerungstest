@@ -4,10 +4,11 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'data.dart';
+import 'monetization.dart';
 
 /// Local-only progress: Leitner boxes, exam history, settings.
 class Store extends ChangeNotifier {
-  Store(this._p, this.bank) {
+  Store(this._p, this.bank, this.pro) {
     final raw = _p.getString('boxes');
     if (raw != null) {
       final m = jsonDecode(raw) as Map<String, dynamic>;
@@ -18,6 +19,7 @@ class Store extends ChangeNotifier {
 
   final SharedPreferences _p;
   final Bank bank;
+  final Pro pro;
   final Map<String, int> _boxes = {};
   List<String> _exams = [];
 
@@ -28,6 +30,27 @@ class Store extends ChangeNotifier {
   String get ui => _p.getString('ui') ?? 'de';
   String get help => _p.getString('help') ?? 'off';
   bool get showHelp => help != 'off';
+
+  String? get examDate => _p.getString('exam_date');
+  int? get daysLeft {
+    final d = examDate;
+    if (d == null) return null;
+    final n = DateTime.now();
+    final diff = DateTime.parse(d).difference(DateTime(n.year, n.month, n.day)).inDays;
+    return diff < 0 ? null : diff;
+  }
+
+  bool get onboarded => _p.getBool('onboarded') ?? false;
+  Future<void> setOnboarded() async {
+    await _p.setBool('onboarded', true);
+    notifyListeners();
+  }
+
+  bool get welcomeSeen => _p.getBool('welcome_seen') ?? false;
+  Future<void> markWelcomeSeen() => _p.setBool('welcome_seen', true);
+
+  bool get paywallSeen => _p.getBool('paywall_seen') ?? false;
+  Future<void> markPaywallSeen() => _p.setBool('paywall_seen', true);
 
   Future<void> set(String k, String v) async {
     await _p.setString(k, v);
