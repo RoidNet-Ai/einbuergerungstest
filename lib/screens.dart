@@ -20,6 +20,14 @@ void _valueMoment(BuildContext context, Store s) {
       welcomeSeen: s.welcomeSeen, markWelcomeSeen: s.markWelcomeSeen);
 }
 
+/// Shows a short reason, then the paywall. Used by the free-tier limits.
+Future<void> _gate(BuildContext context, Store s, String reasonKey) async {
+  ScaffoldMessenger.of(context)
+      .showSnackBar(SnackBar(content: Text(_t(s, reasonKey))));
+  await showPaywall(context, s.pro, s.ui,
+      welcomeSeen: s.welcomeSeen, markWelcomeSeen: s.markWelcomeSeen);
+}
+
 // ───────────────────────── Home ─────────────────────────
 
 class HomeScreen extends StatelessWidget {
@@ -108,7 +116,14 @@ class HomeScreen extends StatelessWidget {
               const SizedBox(height: 12),
               _Tile(Icons.assignment_turned_in, _t(store, 'exam'),
                   _t(store, 'examSub'),
-                  onTap: () => _go(context, ExamScreen(store))),
+                  onTap: () {
+                    if (store.canStartMock || !store.gated) {
+                      store.countMock();
+                      _go(context, ExamScreen(store));
+                    } else {
+                      _gate(context, store, 'gateMock');
+                    }
+                  }),
               _Tile(Icons.route, _t(store, 'learn'), _t(store, 'learnSub'),
                   onTap: () => _go(
                       context,
@@ -121,11 +136,17 @@ class HomeScreen extends StatelessWidget {
                       ))),
               _Tile(Icons.edit_note, _t(store, 'notebook'),
                   '${store.mistakes.length} · ${_t(store, 'notebookSub')}',
-                  onTap: () => _go(
-                      context,
-                      QuizScreen(store,
-                          title: _t(store, 'notebook'),
-                          questions: store.mistakes..shuffle()))),
+                  onTap: () {
+                    if (store.gated) {
+                      _gate(context, store, 'gateFeature');
+                    } else {
+                      _go(
+                          context,
+                          QuizScreen(store,
+                              title: _t(store, 'notebook'),
+                              questions: store.mistakes..shuffle()));
+                    }
+                  }),
               _Tile(Icons.bookmark, _t(store, 'bookmarks'),
                   '${store.bookmarks.length} · ${_t(store, 'bookmarkSub')}',
                   onTap: () => _go(
@@ -433,7 +454,13 @@ class _QuizScreenState extends State<QuizScreen> {
           IconButton(
               tooltip: _t(s, 'listen'),
               icon: const Icon(Icons.volume_up),
-              onPressed: _speak),
+              onPressed: () {
+                if (s.gated) {
+                  _gate(context, s, 'gateFeature');
+                } else {
+                  _speak();
+                }
+              }),
         ],
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(4),

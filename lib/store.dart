@@ -108,6 +108,23 @@ class Store extends ChangeNotifier {
   List<Question> get mistakes =>
       bank.all.where((q) => _boxes[q.id] == 0).toList();
 
+  // ── Free tier: 1 full mock exam per day (counted when it starts). ──
+  static const freeMocksPerDay = 1;
+  int get mocksToday {
+    final k = _key(DateTime.now());
+    return _p.getString('mock_day') == k ? (_p.getInt('mock_n') ?? 0) : 0;
+  }
+
+  bool get canStartMock => pro.isPro || mocksToday < freeMocksPerDay;
+  Future<void> countMock() async {
+    final k = _key(DateTime.now());
+    await _p.setString('mock_day', k);
+    await _p.setInt('mock_n', mocksToday + 1);
+  }
+
+  /// Gating only applies where a purchase is possible (billing configured).
+  bool get gated => !pro.isPro && pro.billingAvailable;
+
   // ── Bookmarks ──
   bool isMarked(String id) => _marks.contains(id);
   List<Question> get bookmarks => bank.all.where((q) => _marks.contains(q.id)).toList();

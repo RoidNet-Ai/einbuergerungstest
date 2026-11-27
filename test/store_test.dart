@@ -27,4 +27,16 @@ void main() {
     await s.toggleMark(a.id);
     expect(s.bookmarks, isEmpty);
   });
+
+  test('free tier: one mock per day, not gated without billing', () async {
+    SharedPreferences.setMockInitialValues({});
+    final p = await SharedPreferences.getInstance();
+    final raw = jsonDecode(File('assets/data/questions.json').readAsStringSync()) as List;
+    final bank = Bank(raw.cast<Map<String, dynamic>>().map(Question.fromJson).toList());
+    final s = Store(p, bank, Pro.disabled(p));
+    expect(s.canStartMock, true);
+    await s.countMock();
+    expect(s.canStartMock, false);
+    expect(s.gated, false); // billing not configured: nothing is locked
+  });
 }
