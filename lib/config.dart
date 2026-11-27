@@ -7,6 +7,11 @@ class AppConfig {
 
   static const entitlement = 'pro';
 
+  static const supportEmail = 'info@roidnet.com';
+  static const developerUrl = 'https://roidnet.com/?utm_source=einbuergerungstest&utm_medium=app&utm_campaign=settings';
+  static const playUrl =
+      'https://play.google.com/store/apps/details?id=com.roidnet.einbuergerungstest&utm_source=app&utm_medium=share&utm_campaign=settings';
+
   /// Product ids to create in the stores and attach in RevenueCat.
   static const productIds = [
     'com.roidnet.einbuergerungstest.pass_1week',

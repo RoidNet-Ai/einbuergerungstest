@@ -87,6 +87,12 @@ const _s = <String, Map<String, String>>{
   'question': {'de': 'Frage', 'en': 'Question', 'ar': 'سؤال', 'tr': 'Soru', 'ru': 'Вопрос'},
   'quit': {'de': 'Beenden?', 'en': 'Quit?', 'ar': 'إنهاء؟', 'tr': 'Çıkılsın mı?', 'ru': 'Выйти?'},
   'time': {'de': 'Zeit abgelaufen', 'en': 'Time is up', 'ar': 'انتهى الوقت', 'tr': 'Süre doldu', 'ru': 'Время вышло'},
+  'rateApp': {'de': 'App bewerten', 'en': 'Rate the app', 'ar': 'قيّم التطبيق', 'tr': 'Uygulamayı puanla', 'ru': 'Оценить приложение'},
+  'shareApp': {'de': 'App teilen', 'en': 'Share the app', 'ar': 'شارك التطبيق', 'tr': 'Uygulamayı paylaş', 'ru': 'Поделиться приложением'},
+  'feedback': {'de': 'Feedback senden', 'en': 'Send feedback', 'ar': 'أرسل ملاحظاتك', 'tr': 'Geri bildirim gönder', 'ru': 'Отправить отзыв'},
+  'shareText': {'de': 'Ich übe für den Einbürgerungstest mit dieser App:', 'en': 'I am practising for the German citizenship test with this app:', 'ar': 'أتدرّب على اختبار التجنيس الألماني بهذا التطبيق:', 'tr': 'Almanya vatandaşlık sınavına bu uygulamayla çalışıyorum:', 'ru': 'Готовлюсь к тесту на гражданство Германии с этим приложением:'},
+  'devBy': {'de': 'Entwickelt von RoidNet', 'en': 'Developed by RoidNet', 'ar': 'تطوير RoidNet', 'tr': 'RoidNet tarafından geliştirildi', 'ru': 'Разработано RoidNet'},
+  'pressAgain': {'de': 'Nochmal drücken zum Beenden', 'en': 'Press back again to exit', 'ar': 'اضغط رجوع مرة أخرى للخروج', 'tr': 'Çıkmak için tekrar geri bas', 'ru': 'Нажмите «назад» ещё раз для выхода'},
   'photoCredit': {'de': 'Bildnachweis', 'en': 'Image credit', 'ar': 'مصدر الصورة', 'tr': 'Görsel kaynağı', 'ru': 'Источник изображения'},
 };
 

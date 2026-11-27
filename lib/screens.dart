@@ -1,8 +1,13 @@
 import 'dart:async';
 
+import 'package:flutter/services.dart' show SystemNavigator;
 import 'package:flutter_tts/flutter_tts.dart';
+import 'package:in_app_review/in_app_review.dart';
+import 'package:share_plus/share_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'config.dart';
 import 'data.dart';
 import 'main.dart' show crimson, gold;
 import 'monetization.dart';
@@ -30,6 +35,8 @@ Future<void> _gate(BuildContext context, Store s, String reasonKey) async {
 
 // ───────────────────────── Home ─────────────────────────
 
+DateTime? _lastBack;
+
 class HomeScreen extends StatelessWidget {
   const HomeScreen(this.store, {super.key});
   final Store store;
@@ -43,7 +50,22 @@ class HomeScreen extends StatelessWidget {
       listenable: Listenable.merge([store, store.pro]),
       builder: (context, _) {
         final pct = (store.readiness * 100).round();
-        return Scaffold(
+        return PopScope(
+          canPop: false,
+          onPopInvokedWithResult: (didPop, _) {
+            if (didPop) return;
+            final now = DateTime.now();
+            if (_lastBack != null &&
+                now.difference(_lastBack!) < const Duration(seconds: 2)) {
+              SystemNavigator.pop();
+              return;
+            }
+            _lastBack = now;
+            ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                duration: const Duration(seconds: 2),
+                content: Text(_t(store, 'pressAgain'))));
+          },
+          child: Scaffold(
           appBar: AppBar(
             title: Text(_t(store, 'title')),
             actions: [
@@ -175,7 +197,7 @@ class HomeScreen extends StatelessWidget {
                   style: const TextStyle(color: Colors.white38, fontSize: 12)),
             ],
           ),
-        );
+        ));
       },
     );
   }
@@ -746,7 +768,53 @@ class SettingsScreen extends StatelessWidget {
             Text(_t(store, 'about'), style: Theme.of(context).textTheme.titleMedium),
             const SizedBox(height: 6),
             Text(_t(store, 'disclaimer'), style: const TextStyle(color: Colors.white70)),
-            const SizedBox(height: 20),
+            const SizedBox(height: 12),
+            ListTile(
+              leading: const Icon(Icons.star_rate_rounded),
+              title: Text(_t(store, 'rateApp')),
+              onTap: () async {
+                final r = InAppReview.instance;
+                if (await r.isAvailable()) {
+                  await r.requestReview();
+                } else {
+                  await r.openStoreListing();
+                }
+              },
+            ),
+            Builder(
+              builder: (ctx) => ListTile(
+                leading: const Icon(Icons.ios_share),
+                title: Text(_t(store, 'shareApp')),
+                onTap: () {
+                  // iPad needs an anchor rect for the share sheet.
+                  final box = ctx.findRenderObject() as RenderBox?;
+                  final origin = box == null
+                      ? null
+                      : box.localToGlobal(Offset.zero) & box.size;
+                  SharePlus.instance.share(ShareParams(
+                    text: '${_t(store, 'shareText')} ${AppConfig.playUrl}',
+                    sharePositionOrigin: origin,
+                  ));
+                },
+              ),
+            ),
+            ListTile(
+              leading: const Icon(Icons.mail_outline),
+              title: Text(_t(store, 'feedback')),
+              subtitle: const Text(AppConfig.supportEmail),
+              onTap: () => launchUrl(Uri(
+                  scheme: 'mailto',
+                  path: AppConfig.supportEmail,
+                  queryParameters: {'subject': 'Einbürgerungstest 2027'})),
+            ),
+            ListTile(
+              leading: const Icon(Icons.public),
+              title: Text(_t(store, 'devBy')),
+              subtitle: const Text('roidnet.com'),
+              onTap: () => launchUrl(Uri.parse(AppConfig.developerUrl),
+                  mode: LaunchMode.externalApplication),
+            ),
+            const SizedBox(height: 12),
             OutlinedButton(
                 onPressed: () => store.reset(), child: Text(_t(store, 'reset'))),
           ],
