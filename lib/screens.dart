@@ -360,7 +360,7 @@ class _QuizScreenState extends State<QuizScreen> {
 
   @override
   void dispose() {
-    tts.stop();
+    tts.stop().catchError((_) => 0);
     super.dispose();
   }
 

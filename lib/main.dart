@@ -34,6 +34,7 @@ ThemeData buildTheme() {
   ).copyWith(primary: gold, onPrimary: Colors.black, error: crimson);
   return ThemeData(
     useMaterial3: true,
+    fontFamilyFallback: const ['NotoSansArabic'],
     colorScheme: scheme,
     scaffoldBackgroundColor: ink,
     cardTheme: CardThemeData(

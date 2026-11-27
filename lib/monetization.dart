@@ -22,6 +22,7 @@ class Pro extends ChangeNotifier {
   bool _ready = false;
 
   bool get isPro => _isPro;
+  bool get adsEnabled => !_disabled;
   bool get billingAvailable => _ready;
 
   Future<void> init() async {
@@ -90,6 +91,14 @@ class Ads {
   static Future<void> init(Pro pro) async {
     if (_started || pro.isPro || AppConfig.bannerUnitId.isEmpty) return;
     _started = true;
+    try {
+      await _start();
+    } catch (e) {
+      debugPrint('Ads init failed: $e');
+    }
+  }
+
+  static Future<void> _start() async {
     final done = Completer<void>();
     ConsentInformation.instance.requestConsentInfoUpdate(
       ConsentRequestParameters(),
@@ -137,7 +146,7 @@ class _AdBannerState extends State<AdBanner> {
   }
 
   Future<void> _load() async {
-    if (widget.pro.isPro) return;
+    if (widget.pro.isPro || !widget.pro.adsEnabled) return;
     await Ads.init(widget.pro);
     if (!Ads.ready || !mounted || widget.pro.isPro) return;
     final w = MediaQuery.of(context).size.width.truncate();
