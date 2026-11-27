@@ -1,18 +1,22 @@
-Prepare for the German naturalisation test (Einbürgerungstest) with all 460 questions from the published question catalogue: 300 general questions plus 10 questions for each of the 16 federal states.
+Prepare for the German citizenship test (Einbürgerungstest, also known as the Leben in Deutschland test) with all 460 questions from the published BAMF question catalogue.
 
-HOW THE REAL TEST WORKS
-The test has 33 questions: 30 general and 3 from your federal state. 17 correct answers are enough to pass. The exam simulation in this app follows exactly that format, with a 60-minute clock.
+You get the questions in German, as in the real test, and a clear reason behind each answer.
 
-WHAT THE APP DOES
-• Exam simulation: 33 questions, time limit, score and mistake review
-• Study path: weak questions come first and are repeated
-• Practise by topic: Democracy and state, History and responsibility, Germany and Europe, People and society
-• All 16 federal states, including coat-of-arms and map questions
-• Readiness score: see how prepared you are
-• Read aloud: hear questions and answers in German
-• Translation help in English, Arabic, Turkish and Russian under each question and answer
-• Fully offline, no account or sign-in
-• App language: German, English, Arabic (right to left), Turkish and Russian
+WHAT YOU GET
+- Exam simulation: 33 questions, 60 minutes, 17 correct answers to pass
+- "Why?" explanations for the 300 general questions, in German and English
+- Study path that repeats the questions you get wrong
+- Practice by topic and for all 16 federal states, with coat-of-arms and map questions
+- Mistake notebook, bookmarks, daily goal and streak
+- Readiness score for your Einbürgerungstest
+- Read aloud in German
+- Translation help in English, Arabic, Turkish and Russian
+- Works without an internet connection, no account needed
 
-NOTES
-This app is an independent study aid and is not affiliated with BAMF or any authority. It is based on the published BAMF question catalogue (as of 7 May 2025). The questions stay in German, as in the real test. Translations are machine-assisted study aids, and the German text is authoritative. Check current facts, for example office holders, with official sources: oet.bamf.de.
+HOW THE TEST WORKS
+The Einbürgerungstest has 33 multiple-choice questions: 30 general and 3 about your federal state. 17 correct answers are enough to pass.
+
+GOOD TO KNOW
+This app is an independent study aid. It is not affiliated with BAMF or any authority. It is based on the published BAMF question catalogue (as of 7 May 2025). Translations are study aids; the German text is authoritative. Check changing facts on oet.bamf.de.
+
+For support and inquiries: info@roidnet.com

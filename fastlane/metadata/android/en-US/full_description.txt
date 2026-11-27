@@ -1,18 +1,33 @@
-Prepare for the German naturalisation test (Einbürgerungstest) with all 460 questions from the published question catalogue: 300 general questions plus 10 questions for each of the 16 federal states.
+🇩🇪 German Citizenship Test 2027 - Einbürgerungstest practice with all 460 questions
 
-HOW THE REAL TEST WORKS
-The test has 33 questions: 30 general and 3 from your federal state. 17 correct answers are enough to pass. The exam simulation in this app follows exactly that format, with a 60-minute clock.
+Prepare for the German citizenship test (Einbürgerungstest, also called the Leben in Deutschland test) with every question from the published BAMF question catalogue: 300 general questions plus 10 questions for each of the 16 federal states. Practise the German citizenship test on your phone, at your own pace, and see after every answer WHY it is right.
 
-WHAT THE APP DOES
-• Exam simulation: 33 questions, time limit, score and mistake review
-• Study path: weak questions come first and are repeated
-• Practise by topic: Democracy and state, History and responsibility, Germany and Europe, People and society
-• All 16 federal states, including coat-of-arms and map questions
-• Readiness score: see how prepared you are
-• Read aloud: hear questions and answers in German
-• Translation help in English, Arabic, Turkish and Russian under each question and answer
-• Fully offline, no account or sign-in
-• App language: German, English, Arabic (right to left), Turkish and Russian
+✅ Exam simulation that follows the real Einbürgerungstest: 33 questions, 60 minutes, 17 correct answers to pass
+✅ "Why?" explanations under each answer for the 300 general questions, in German and English
+✅ Study path: questions you get wrong come back until you know them
+✅ Practise the German citizenship test by topic: democracy and state, history and responsibility, Germany and Europe, people and society
+✅ All 16 federal states with coat-of-arms and map questions
 
-NOTES
-This app is an independent study aid and is not affiliated with BAMF or any authority. It is based on the published BAMF question catalogue (as of 7 May 2025). The questions stay in German, as in the real test. Translations are machine-assisted study aids, and the German text is authoritative. Check current facts, for example office holders, with official sources: oet.bamf.de.
+📖 HOW THE EINBÜRGERUNGSTEST WORKS
+
+The Einbürgerungstest has 33 multiple-choice questions: 30 general questions and 3 about your federal state. You pass with 17 correct answers. This app trains exactly that format, so the real German citizenship test feels familiar. The questions stay in German, as in the real test.
+
+🌍 HELP IN YOUR LANGUAGE
+
+Under every question and answer you can switch on a translation in English, Arabic, Turkish or Russian. The translations are study aids; the German text is the one that counts in the Einbürgerungstest. The app itself speaks German, English, Arabic (right to left), Turkish and Russian.
+
+🧠 LEARN SMARTER, NOT LONGER
+
+Your mistake notebook collects every question you answered wrong last time. Bookmark hard questions. Set a daily goal and build a streak. Your readiness score shows how prepared you are for the Leben in Deutschland test. Hear questions and answers read aloud in German to train your listening.
+
+📅 FREE TO PRACTISE
+
+All 460 questions are free, with a free mock exam every day. Optional Pro unlocks unlimited mock exams, mistake drills and read-aloud. Pro is a one-time purchase or a short pass, with no automatic renewal. The app works without an internet connection.
+
+ℹ️ GOOD TO KNOW
+
+This app is an independent study aid. It is not affiliated with BAMF or any authority. It is based on the published BAMF question catalogue (as of 7 May 2025). Facts that change, such as office holders, are marked in the explanations. Check them on oet.bamf.de before your exam.
+
+🚀 Start your Einbürgerungstest practice today and walk into the German citizenship test prepared.
+
+For support and inquiries: info@roidnet.com
