@@ -85,6 +85,11 @@ void main() {
       await _shot(t, lang, '2_exam');
       await t.pageBack();
       await t.pumpAndSettle();
+      // The exam asks for confirmation before quitting.
+      await t.tap(find.descendant(
+          of: find.byType(AlertDialog),
+          matching: find.byType(FilledButton)));
+      await t.pumpAndSettle();
 
       // topics
       await t.ensureVisible(find.byIcon(Icons.category));

@@ -94,6 +94,16 @@ const _s = <String, Map<String, String>>{
   'devBy': {'de': 'Entwickelt von RoidNet', 'en': 'Developed by RoidNet', 'ar': 'تطوير RoidNet', 'tr': 'RoidNet tarafından geliştirildi', 'ru': 'Разработано RoidNet'},
   'pressAgain': {'de': 'Nochmal drücken zum Beenden', 'en': 'Press back again to exit', 'ar': 'اضغط رجوع مرة أخرى للخروج', 'tr': 'Çıkmak için tekrar geri bas', 'ru': 'Нажмите «назад» ещё раз для выхода'},
   'photoCredit': {'de': 'Bildnachweis', 'en': 'Image credit', 'ar': 'مصدر الصورة', 'tr': 'Görsel kaynağı', 'ru': 'Источник изображения'},
+  'cancel': {'de': 'Abbrechen', 'en': 'Cancel', 'ar': 'إلغاء', 'tr': 'Vazgeç', 'ru': 'Отмена'},
+  'leave': {'de': 'Beenden', 'en': 'Quit', 'ar': 'إنهاء', 'tr': 'Çık', 'ru': 'Выйти'},
+  'quitExamBody': {'de': 'Die Prüfung läuft noch. Wirklich beenden? Ihre Antworten gehen verloren.', 'en': 'The exam is still running. Quit anyway? Your answers will be lost.', 'ar': 'الاختبار ما زال جاريًا. هل تريد الإنهاء؟ ستفقد إجاباتك.', 'tr': 'Sınav henüz bitmedi. Yine de çıkılsın mı? Cevapların silinecek.', 'ru': 'Экзамен ещё идёт. Выйти? Ваши ответы будут потеряны.'},
+  'resetConfirm': {'de': 'Gesamter Lernfortschritt, Prüfungsergebnisse und Merkliste werden gelöscht.', 'en': 'All study progress, exam results and bookmarks will be deleted.', 'ar': 'سيُحذف كل تقدمك في الدراسة ونتائج الاختبارات والمحفوظات.', 'tr': 'Tüm çalışma ilerlemen, sınav sonuçların ve yer imlerin silinecek.', 'ru': 'Весь прогресс, результаты экзаменов и закладки будут удалены.'},
+  'ttsFailed': {'de': 'Vorlesen ist auf diesem Gerät nicht verfügbar.', 'en': 'Read-aloud is not available on this device.', 'ar': 'القراءة الصوتية غير متاحة على هذا الجهاز.', 'tr': 'Sesli okuma bu cihazda kullanılamıyor.', 'ru': 'Озвучка недоступна на этом устройстве.'},
+  'passNeed': {'de': 'von 33 richtig nötig', 'en': 'of 33 needed to pass', 'ar': 'من 33 إجابة صحيحة مطلوبة', 'tr': 'doğru gerekli (33 üzerinden)', 'ru': 'из 33 нужно для сдачи'},
+  'emptyBookmarkTitle': {'de': 'Noch keine gemerkten Fragen', 'en': 'No saved questions yet', 'ar': 'لا أسئلة محفوظة بعد', 'tr': 'Kayıtlı soru yok', 'ru': 'Пока нет сохранённых вопросов'},
+  'emptyBookmarkBody': {'de': 'Tippen Sie beim Üben auf das Lesezeichen, um Fragen hier zu sammeln.', 'en': 'Tap the bookmark icon while practising to collect questions here.', 'ar': 'اضغط على أيقونة الحفظ أثناء التدريب لجمع الأسئلة هنا.', 'tr': 'Çalışırken yer imi simgesine dokunarak soruları burada topla.', 'ru': 'Нажимайте на значок закладки во время практики, чтобы собирать вопросы здесь.'},
+  'emptyNotebookTitle': {'de': 'Keine offenen Fehler', 'en': 'No open mistakes', 'ar': 'لا أخطاء معلّقة', 'tr': 'Açık hata yok', 'ru': 'Нет открытых ошибок'},
+  'emptyNotebookBody': {'de': 'Falsch beantwortete Fragen landen hier, bis Sie sie sicher können.', 'en': 'Questions answered wrong land here until you know them well.', 'ar': 'تصل الأسئلة المُجاب عنها خطأً هنا حتى تتقنها.', 'tr': 'Yanlış cevaplanan sorular, iyice öğrenene kadar burada durur.', 'ru': 'Неверно отвеченные вопросы остаются здесь, пока вы их не усвоите.'},
 };
 
 String tr(String lang, String key) => _s[key]?[lang] ?? _s[key]?['de'] ?? key;

@@ -17,6 +17,9 @@ import 'strings.dart';
 
 String _t(Store s, String k) => tr(s.ui, k);
 
+/// Which empty state a quiz list shows when it has no questions.
+enum EmptyKind { generic, notebook, bookmarks }
+
 /// Value-moment paywall: once, after the first finished quiz or exam.
 void _valueMoment(BuildContext context, Store s) {
   if (s.paywallSeen) return;
@@ -166,7 +169,8 @@ class HomeScreen extends StatelessWidget {
                           context,
                           QuizScreen(store,
                               title: _t(store, 'notebook'),
-                              questions: store.mistakes..shuffle()));
+                              empty: EmptyKind.notebook,
+                              questions: [...store.mistakes]..shuffle()));
                     }
                   }),
               _Tile(Icons.bookmark, _t(store, 'bookmarks'),
@@ -175,6 +179,7 @@ class HomeScreen extends StatelessWidget {
                       context,
                       QuizScreen(store,
                           title: _t(store, 'bookmarks'),
+                          empty: EmptyKind.bookmarks,
                           questions: store.bookmarks))),
               _Tile(Icons.category, _t(store, 'topics'), null,
                   onTap: () => _go(context, TopicsScreen(store))),
@@ -230,7 +235,9 @@ class _Tile extends StatelessWidget {
           leading: Icon(icon, color: gold, size: 30),
           title: Text(title, style: const TextStyle(fontWeight: FontWeight.w700)),
           subtitle: sub == null ? null : Text(sub!),
-          trailing: const Icon(Icons.chevron_right),
+          trailing: Icon(Directionality.of(context) == TextDirection.rtl
+              ? Icons.chevron_left
+              : Icons.chevron_right),
           onTap: onTap,
         ),
       );
@@ -306,15 +313,21 @@ class QuestionCard extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
-        Text(q.text,
-            style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w700, height: 1.3)),
+        Directionality(
+          textDirection: TextDirection.ltr,
+          child: Text(q.text,
+              style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w700, height: 1.3)),
+        ),
         if (h != null)
           Padding(
             padding: const EdgeInsets.only(top: 8),
             child: Directionality(
               textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
-              child: Text(h.q,
-                  style: const TextStyle(color: Colors.white60, fontSize: 15, height: 1.3)),
+              child: SizedBox(
+                width: double.infinity,
+                child: Text(h.q,
+                    style: const TextStyle(color: Colors.white60, fontSize: 15, height: 1.3)),
+              ),
             ),
           ),
         if (q.images.length == 1) ...[
@@ -322,7 +335,18 @@ class QuestionCard extends StatelessWidget {
           ClipRRect(
             borderRadius: BorderRadius.circular(12),
             child: Image.asset('assets/img/${q.images.first}',
-                fit: BoxFit.contain, height: 220),
+                fit: BoxFit.contain,
+                height: 220,
+                errorBuilder: (_, _, _) => Container(
+                      height: 120,
+                      decoration: BoxDecoration(
+                        color: const Color(0xFF1F222B),
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: const Center(
+                          child: Icon(Icons.broken_image_outlined,
+                              color: Colors.white38, size: 40)),
+                    )),
           ),
           if (q.credit != null)
             Padding(
@@ -354,7 +378,10 @@ class QuestionCard extends StatelessWidget {
                           color: border(i) ?? Colors.white24, width: 4),
                     ),
                     child: Image.asset('assets/img/${q.images[i]}',
-                        fit: BoxFit.contain),
+                        fit: BoxFit.contain,
+                        errorBuilder: (_, _, _) => const Center(
+                            child: Icon(Icons.broken_image_outlined,
+                                color: Colors.black26))),
                   ),
                 ),
             ],
@@ -377,16 +404,26 @@ class QuestionCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(q.options[i], style: const TextStyle(fontSize: 16)),
+                      Directionality(
+                        textDirection: TextDirection.ltr,
+                        child: SizedBox(
+                          width: double.infinity,
+                          child: Text(q.options[i],
+                              style: const TextStyle(fontSize: 16)),
+                        ),
+                      ),
                       if (h != null && i < h.o.length)
                         Directionality(
                           textDirection:
                               rtl ? TextDirection.rtl : TextDirection.ltr,
-                          child: Padding(
-                            padding: const EdgeInsets.only(top: 4),
-                            child: Text(h.o[i],
-                                style: const TextStyle(
-                                    color: Colors.white54, fontSize: 14)),
+                          child: SizedBox(
+                            width: double.infinity,
+                            child: Padding(
+                              padding: const EdgeInsets.only(top: 4),
+                              child: Text(h.o[i],
+                                  style: const TextStyle(
+                                      color: Colors.white54, fontSize: 14)),
+                            ),
                           ),
                         ),
                     ],
@@ -413,15 +450,25 @@ class QuestionCard extends StatelessWidget {
                       style: const TextStyle(color: gold, fontWeight: FontWeight.w700)),
                 ]),
                 const SizedBox(height: 6),
-                Text(q.explain['de']!, style: const TextStyle(fontSize: 15, height: 1.35)),
+                Directionality(
+                  textDirection: TextDirection.ltr,
+                  child: SizedBox(
+                    width: double.infinity,
+                    child: Text(q.explain['de']!,
+                        style: const TextStyle(fontSize: 15, height: 1.35)),
+                  ),
+                ),
                 if (store.showHelp && q.explain[store.help] != null)
                   Directionality(
                     textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
-                    child: Padding(
-                      padding: const EdgeInsets.only(top: 6),
-                      child: Text(q.explain[store.help]!,
-                          style: const TextStyle(
-                              color: Colors.white60, fontSize: 14, height: 1.35)),
+                    child: SizedBox(
+                      width: double.infinity,
+                      child: Padding(
+                        padding: const EdgeInsets.only(top: 6),
+                        child: Text(q.explain[store.help]!,
+                            style: const TextStyle(
+                                color: Colors.white60, fontSize: 14, height: 1.35)),
+                      ),
                     ),
                   ),
               ],
@@ -436,10 +483,15 @@ class QuestionCard extends StatelessWidget {
 // ───────────────────────── Quiz (instant feedback) ─────────────────────────
 
 class QuizScreen extends StatefulWidget {
-  const QuizScreen(this.store, {super.key, required this.title, required this.questions});
+  const QuizScreen(this.store,
+      {super.key,
+      required this.title,
+      required this.questions,
+      this.empty = EmptyKind.generic});
   final Store store;
   final String title;
   final List<Question> questions;
+  final EmptyKind empty;
 
   @override
   State<QuizScreen> createState() => _QuizScreenState();
@@ -461,8 +513,16 @@ class _QuizScreenState extends State<QuizScreen> {
   }
 
   Future<void> _speak() async {
-    await tts.setLanguage('de-DE');
-    await tts.speak('${q.text}. ${q.imageOptions ? '' : q.options.join('. ')}');
+    try {
+      await tts.setLanguage('de-DE');
+      await tts.stop();
+      await tts.speak('${q.text}. ${q.imageOptions ? '' : q.options.join('. ')}');
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(_t(s, 'ttsFailed'))));
+      }
+    }
   }
 
   Future<void> _pick(int a) async {
@@ -488,11 +548,52 @@ class _QuizScreenState extends State<QuizScreen> {
   @override
   Widget build(BuildContext context) {
     if (widget.questions.isEmpty) {
+      final (icon, color, titleKey, bodyKey) = switch (widget.empty) {
+        EmptyKind.notebook => (
+            Icons.task_alt,
+            Colors.greenAccent,
+            'emptyNotebookTitle',
+            'emptyNotebookBody'
+          ),
+        EmptyKind.bookmarks => (
+            Icons.bookmark_border,
+            Colors.white24,
+            'emptyBookmarkTitle',
+            'emptyBookmarkBody'
+          ),
+        EmptyKind.generic => (
+            Icons.inbox_outlined,
+            Colors.white24,
+            'emptyList',
+            null
+          ),
+      };
       return Scaffold(
-          appBar: AppBar(title: Text(widget.title)),
-          body: Center(
-              child: Text(_t(s, 'emptyList'),
-                  style: const TextStyle(color: Colors.white60))));
+        appBar: AppBar(title: Text(widget.title)),
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(32),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(icon, size: 64, color: color),
+                const SizedBox(height: 16),
+                Text(_t(s, titleKey),
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                        fontSize: 18, fontWeight: FontWeight.w700)),
+                if (bodyKey != null) ...[
+                  const SizedBox(height: 8),
+                  Text(_t(s, bodyKey),
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                          color: Colors.white60, height: 1.35)),
+                ],
+              ],
+            ),
+          ),
+        ),
+      );
     }
     final revealed = picked != null;
     return Scaffold(
@@ -538,15 +639,28 @@ class _QuizScreenState extends State<QuizScreen> {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Text(
-                      picked == q.answer
-                          ? _t(s, 'correct')
-                          : '${_t(s, 'wrong')} ${q.imageOptions ? 'Bild ${q.answer + 1}' : q.options[q.answer]}',
+                      picked == q.answer ? _t(s, 'correct') : _t(s, 'wrong'),
                       style: TextStyle(
                           fontWeight: FontWeight.w700,
                           color: picked == q.answer
                               ? Colors.greenAccent
                               : crimson),
                     ),
+                    if (picked != q.answer)
+                      Padding(
+                        padding: const EdgeInsets.only(top: 2),
+                        child: Directionality(
+                          textDirection: TextDirection.ltr,
+                          child: Text(
+                            q.imageOptions
+                                ? 'Bild ${q.answer + 1}'
+                                : q.options[q.answer],
+                            textAlign: TextAlign.center,
+                            style: const TextStyle(
+                                color: Colors.white70, fontSize: 13),
+                          ),
+                        ),
+                      ),
                     const SizedBox(height: 8),
                     FilledButton(
                         onPressed: _next,
@@ -621,13 +735,37 @@ class _ExamScreenState extends State<ExamScreen> {
     }
   }
 
+  Future<void> _confirmQuit() async {
+    final yes = await showDialog<bool>(
+      context: context,
+      builder: (dctx) => AlertDialog(
+        title: Text(_t(s, 'quit')),
+        content: Text(_t(s, 'quitExamBody')),
+        actions: [
+          TextButton(
+              onPressed: () => Navigator.of(dctx).pop(false),
+              child: Text(_t(s, 'cancel'))),
+          FilledButton(
+              onPressed: () => Navigator.of(dctx).pop(true),
+              child: Text(_t(s, 'leave'))),
+        ],
+      ),
+    );
+    if (yes == true && mounted) Navigator.of(context).pop();
+  }
+
   @override
   Widget build(BuildContext context) {
     if (done) return _result(context);
     final mm = (left ~/ 60).toString().padLeft(2, '0');
     final ss = (left % 60).toString().padLeft(2, '0');
     final last = i == qs.length - 1;
-    return Scaffold(
+    return PopScope(
+      canPop: done,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop && !done) _confirmQuit();
+      },
+      child: Scaffold(
       appBar: AppBar(
         title: Text('${_t(s, 'question')} ${i + 1}/${qs.length}'),
         actions: [
@@ -635,7 +773,9 @@ class _ExamScreenState extends State<ExamScreen> {
             padding: const EdgeInsets.only(right: 16),
             child: Center(
                 child: Text('$mm:$ss',
-                    style: const TextStyle(fontWeight: FontWeight.w700))),
+                    style: TextStyle(
+                        fontWeight: FontWeight.w700,
+                        color: left <= 300 ? crimson : null))),
           ),
         ],
       ),
@@ -654,7 +794,10 @@ class _ExamScreenState extends State<ExamScreen> {
                   if (i > 0)
                     IconButton.filledTonal(
                         onPressed: () => setState(() => i--),
-                        icon: const Icon(Icons.arrow_back)),
+                        icon: Icon(Directionality.of(context) ==
+                                TextDirection.rtl
+                            ? Icons.arrow_forward
+                            : Icons.arrow_back)),
                   const SizedBox(width: 8),
                   Expanded(
                     child: FilledButton(
@@ -671,6 +814,7 @@ class _ExamScreenState extends State<ExamScreen> {
             ),
           ),
         ],
+      ),
       ),
     );
   }
@@ -692,6 +836,9 @@ class _ExamScreenState extends State<ExamScreen> {
           Center(
               child: Text('$correct / ${qs.length}',
                   style: const TextStyle(fontSize: 44, fontWeight: FontWeight.w800))),
+          Center(
+              child: Text('$passMark ${_t(s, 'passNeed')}',
+                  style: const TextStyle(color: Colors.white54, fontSize: 13))),
           Center(
               child: Text(left <= 0 ? _t(s, 'time') : _t(s, ok ? 'passed' : 'failed'),
                   style: const TextStyle(fontSize: 20))),
@@ -816,7 +963,25 @@ class SettingsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
             OutlinedButton(
-                onPressed: () => store.reset(), child: Text(_t(store, 'reset'))),
+                onPressed: () async {
+                  final yes = await showDialog<bool>(
+                    context: context,
+                    builder: (dctx) => AlertDialog(
+                      title: Text(_t(store, 'reset')),
+                      content: Text(_t(store, 'resetConfirm')),
+                      actions: [
+                        TextButton(
+                            onPressed: () => Navigator.of(dctx).pop(false),
+                            child: Text(_t(store, 'cancel'))),
+                        FilledButton(
+                            onPressed: () => Navigator.of(dctx).pop(true),
+                            child: Text(_t(store, 'reset'))),
+                      ],
+                    ),
+                  );
+                  if (yes == true) await store.reset();
+                },
+                child: Text(_t(store, 'reset'))),
           ],
         ),
       ),
