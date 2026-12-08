@@ -4,6 +4,7 @@ import 'package:purchases_flutter/purchases_flutter.dart';
 import 'monetization.dart';
 import 'strings.dart';
 
+import 'features/settings/settings_page.dart';
 const welcomeOfferingId = 'welcome';
 
 /// Opens the full-screen paywall. When the user closes the first paywall,
@@ -116,6 +117,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
       appBar: AppBar(
         automaticallyImplyLeading: false,
         actions: [
+          IconButton(
+            icon: const Icon(Icons.settings_outlined),
+            onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => const RoidnetSettingsPage())),
+          ),
           IconButton(
             tooltip: t('close'),
             icon: const Icon(Icons.close),
