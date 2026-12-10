@@ -178,9 +178,9 @@ jobs:
             exit 1
           fi
           CAPTION="German Citizenship Test 2027
-الحجم ٣٢٫٦ ميغابايت
-الأسئلة بالألمانية
-افتح اختبار وكمّله وشوف شاشة النتيجة"
+          الحجم ٣٢٫٦ ميغابايت
+          الأسئلة بالألمانية
+          افتح اختبار وكمّله وشوف شاشة النتيجة"
           python .github/scripts/send_to_telegram.py "$APK_PATH" "$CAPTION"
 
       # --- Notify on build FAILURE (short message, no logs) ---
