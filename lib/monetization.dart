@@ -215,12 +215,9 @@ class _AdBannerState extends State<AdBanner> {
     if (widget.pro.isPro || !widget.pro.adsEnabled) return;
     await Ads.init(widget.pro);
     if (!Ads.ready || !mounted || widget.pro.isPro) return;
-    final w = MediaQuery.of(context).size.width.truncate();
-    final size = await AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(w);
-    if (size == null) return;
     _ad = BannerAd(
       adUnitId: AppConfig.bannerUnitId,
-      size: size,
+      size: AdSize.banner,
       request: const AdRequest(),
       listener: BannerAdListener(
         onAdLoaded: (_) {
