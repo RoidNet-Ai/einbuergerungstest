@@ -78,6 +78,7 @@ const _s = <String, Map<String, String>>{
   'bookmarks': {'de': 'Merkliste', 'en': 'Bookmarks', 'ar': 'المفضلة', 'tr': 'Yer imleri', 'ru': 'Закладки'},
   'bookmarkSub': {'de': 'Ihre markierten Fragen', 'en': 'Your saved questions', 'ar': 'أسئلتك المحفوظة', 'tr': 'Kaydettiğiniz sorular', 'ru': 'Сохранённые вопросы'},
   'emptyList': {'de': 'Noch nichts hier.', 'en': 'Nothing here yet.', 'ar': 'لا شيء هنا بعد.', 'tr': 'Henüz bir şey yok.', 'ru': 'Пока пусто.'},
+  'noSeen': {'de': 'Noch keine Frage gesehen', 'en': 'No questions seen yet', 'ar': 'لم تشاهد أي سؤال بعد', 'tr': 'Henüz soru görülmedi', 'ru': 'Пока нет просмотренных вопросов'},
   'streak': {'de': 'Tage in Folge', 'en': 'day streak', 'ar': 'أيام متتالية', 'tr': 'gün üst üste', 'ru': 'дн. подряд'},
   'today': {'de': 'heute', 'en': 'today', 'ar': 'اليوم', 'tr': 'bugün', 'ru': 'сегодня'},
   'goalDone': {'de': 'Tagesziel erreicht', 'en': 'Daily goal reached', 'ar': 'تحقق الهدف اليومي', 'tr': 'Günlük hedef tamam', 'ru': 'Цель дня выполнена'},

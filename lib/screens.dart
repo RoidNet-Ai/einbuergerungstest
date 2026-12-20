@@ -119,14 +119,15 @@ class HomeScreen extends StatelessWidget {
                                 style: Theme.of(context).textTheme.titleLarge),
                             const SizedBox(height: 6),
                             Text(
-                                '${store.seen} ${_t(store, 'seen')} · ${store.mastered} ${_t(store, 'mastered')}',
+                                store.seen == 0
+                                    ? _t(store, 'noSeen')
+                                    : '${store.seen} ${_t(store, 'seen')} · ${store.mastered} ${_t(store, 'mastered')}',
                                 style: const TextStyle(color: Colors.white70)),
                             Text(store.state,
                                 style: const TextStyle(color: Colors.white54)),
                             Text(
-                                store.answeredToday >= store.dailyGoal
-                                    ? '${_t(store, 'goalDone')} · ${store.streak} ${_t(store, 'streak')}'
-                                    : '${store.answeredToday}/${store.dailyGoal} ${_t(store, 'today')} · ${store.streak} ${_t(store, 'streak')}',
+                                '${store.answeredToday >= store.dailyGoal ? _t(store, 'goalDone') : '${store.answeredToday}/${store.dailyGoal} ${_t(store, 'today')}'}'
+                                '${store.streak > 0 ? ' · ${store.streak} ${_t(store, 'streak')}' : ''}',
                                 style: const TextStyle(color: gold, fontSize: 13)),
                             if (store.daysLeft != null)
                               Text('${store.daysLeft} ${_t(store, 'daysLeft')}',
