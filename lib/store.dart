@@ -8,6 +8,14 @@ import 'monetization.dart';
 
 /// Local-only progress: Leitner boxes, exam history, settings.
 class Store extends ChangeNotifier {
+  /// True while the store screenshots are being rendered. A capture drives the
+  /// app to reach the screens it photographs, and a tap records an answer, which
+  /// makes the figures in a frame a function of the harness rather than of the
+  /// seed. `!kReleaseMode` is part of the constant: a flag a release build can
+  /// reach is a flag the app's own rule refuses.
+  static const bool captureMode =
+      bool.fromEnvironment('CAPTURE_MODE') && !kReleaseMode;
+
   Store(this._p, this.bank, this.pro) {
     final raw = _p.getString('boxes');
     if (raw != null) {
@@ -64,6 +72,7 @@ class Store extends ChangeNotifier {
   int? box(String id) => _boxes[id];
 
   Future<void> record(Question q, bool ok) async {
+    if (captureMode) return;
     final b = _boxes[q.id] ?? 0;
     _boxes[q.id] = ok ? (b + 1).clamp(0, maxBox) : 0;
     _countToday();

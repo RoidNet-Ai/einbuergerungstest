@@ -28,12 +28,26 @@ Future<void> _font(String family, List<String> files) async {
 final _key = GlobalKey();
 
 Future<void> _shot(WidgetTester t, String lang, String name) async {
+  // A frame is a function of the seed only if drawing it changes nothing in the
+  // store. Snapshotted before the page is pumped, compared after the file is
+  // written: a tap on the way to the screen shows up as a changed key, named,
+  // with both values printed.
+  final shotPrefs = await SharedPreferences.getInstance();
+  final seededStoreAtShoot = <String, String>{
+    for (final k in shotPrefs.getKeys()) k: shotPrefs.get(k).toString(),
+  };
   await t.pump(const Duration(milliseconds: 400));
   final boundary = _key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
   final image = await t.runAsync(() => boundary.toImage(pixelRatio: 3));
   final data = await t.runAsync(() => image!.toByteData(format: ui.ImageByteFormat.png));
   final f = File('build/shots/$lang/$name.png')..createSync(recursive: true);
   f.writeAsBytesSync(data!.buffer.asUint8List());
+  for (final k in seededStoreAtShoot.keys) {
+    expect(shotPrefs.get(k).toString(), seededStoreAtShoot[k],
+        reason: 'drawing $name changed "$k": seeded ${seededStoreAtShoot[k]}, '
+            'stored ${shotPrefs.get(k)}. The frame shows the taps rather than '
+            'the seed; run with --dart-define=CAPTURE_MODE=true.');
+  }
 }
 
 Future<Store> _store(String lang) async {
