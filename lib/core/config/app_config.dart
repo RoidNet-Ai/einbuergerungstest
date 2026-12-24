@@ -3,7 +3,7 @@ class AppConfig {
   AppConfig._();
 
   static const String appNameEn = 'einbuergerungstest';
-  static const String appNameAr = 'einbuergerungstest';
+  static const String appNameAr = 'اختبار الجنسية';
 
   // Standard RoidNet settings/contact config (skills: roidnet-standards)
   static const String packageName = 'com.roidnet.einbuergerungstest';
