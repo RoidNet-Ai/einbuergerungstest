@@ -4,7 +4,11 @@ Run: flutter test --tags screenshots test/screenshot_test.dart && python3 tool/c
 import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-NOTO = '/usr/share/fonts/truetype/noto/'
+# The faces ship with the app. They used to come from /usr/share/fonts/truetype/noto/,
+# so the frames could only be rebuilt on a machine that had Noto installed - and the
+# repo held no font at all, which made it look like the art had no source.
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+NOTO = os.path.join(ROOT, 'assets', 'fonts') + os.sep
 W, H = 1080, 1920
 INK = (20, 22, 28)
 GOLD = (242, 183, 5)
